@@ -5,6 +5,12 @@ All notable changes to **Echoes Notes** (formerly *Echoes*) are documented in th
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.1] - 2026-12-13
+
+### Changed
+
+- **Android-only focus**: Removed Linux desktop integration, Flatpak/Debian packaging, native D-Bus scaffolding, and non-Android platform shells so Echoes Notes stays lean and focused on Android.
+
 ## [1.2.0] - 2026-12-13
 
 ### Changed
@@ -48,6 +54,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - First stable release with visual refresh, unified Android text-selection formatting menu, non-blocking note deletion on slow relays, and resolved `versionCode` continuity.
 
+[1.2.1]: https://github.com/Lwb89dev/echoes/compare/v1.2.0...v1.2.1
 [1.2.0]: https://github.com/Lwb89dev/echoes/compare/v1.1.3...v1.2.0
 [1.1.3]: https://github.com/Lwb89dev/echoes/compare/v1.1.2...v1.1.3
 [1.1.2]: https://github.com/Lwb89dev/echoes/compare/v1.1.1...v1.1.2

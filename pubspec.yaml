@@ -12,7 +12,7 @@ publish_to: 'none'
 # builds. Every release from here on must keep incrementing from 2014, never
 # reset lower — see the "versionCode poisoning" project memory for the full
 # incident writeups.
-version: 1.2.0+2019
+version: 1.2.1+2020
 
 environment:
   sdk: ^3.12.2
@@ -168,43 +168,10 @@ flutter:
 #   dart run flutter_launcher_icons
 flutter_launcher_icons:
   android: true
-  ios: true
   image_path: "assets/icon/icon.png"
-  # The adaptive icon's two layers: a transparent foreground carrying the
-  # mark over an OPAQUE brand tile. The background layer must be opaque —
-  # Android's adaptive-icon spec says so, and a transparent one leaves the
-  # launcher masking empty space, which is what made the drawer icon render
-  # wrong once already (see git history around the notebook-and-quill icon).
-  #
-  # Unlike the old mark, this artwork has no built-in margin — the card
-  # stack fills its own crop edge-to-edge — so the foreground source image
-  # itself is pre-padded (to ~60% fill) to clear the 66dp/108dp (~61%)
-  # safe-zone circle every launcher mask is guaranteed to keep, confirmed by
-  # actually compositing+masking the generated foreground rather than just
-  # eyeballing the flat PNG.
-  # `adaptive_icon_foreground_inset` must stay explicit at 0 — omitting it
-  # doesn't mean "no inset", the tool's own default is 16%, which stacked on
-  # top of the pre-padding above shrank the icon down to a speck inside its
-  # tile (confirmed by rendering the actual composited+masked result, not
-  # just eyeballing the foreground PNG alone).
   adaptive_icon_background: "#FCF8F0"
   adaptive_icon_foreground: "assets/icon/android_adaptive_foreground.png"
   adaptive_icon_foreground_inset: 0
-  remove_alpha_ios: true
-  web:
-    generate: true
-    background_color: "#FCF8F0"
-    theme_color: "#FCF8F0"
-  # Windows embeds this as windows/runner/resources/app_icon.ico.
-  # icon_squircle.png keeps the artwork's rounded-squircle silhouette on a
-  # transparent canvas. icon.png stays the edge-to-edge square the Android
-  # and iOS masks expect; pointing Windows at that file paints the corners
-  # cream and the squircle disappears. Linux has no step here — hicolor
-  # PNGs under flatpak/ are the same squircle, resized by hand.
-  windows:
-    generate: true
-    image_path: "assets/icon/icon_squircle.png"
-    icon_size: 256
 
 # Native splash. The mark is the squircle itself (assets/icon/icon-new.png
 # with the black canvas removed), not a square flood-fill of it. Android 12

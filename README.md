@@ -6,15 +6,16 @@
 
 **Offline-first, end-to-end encrypted notes — synced privately over [Nostr](https://nostr.com), on your terms.**
 
-Echoes Notes (formerly *Echoes*) is part of the **Echoes** productivity suite — alongside **[Echoes Calendar](https://github.com/Lwb89dev/astraea)** and **[Echoes Tasks](https://github.com/Lwb89dev/kairos)** — built for Android and Linux/Windows desktop with the same offline-first, Nostr-native philosophy. Every note, checklist, image, and voice memo is saved locally first and stays fully usable with no connection at all. Nothing is ever published without an explicit opt-in: a note only starts syncing after you sync it once yourself — from then on, *that* note's updates ride the background sync (on launch, periodically, and on reconnect), while everything else stays local-only. Everything that leaves the device is encrypted before it goes: note content is NIP-44 self-encrypted, and image/voice attachments are AES-256-GCM encrypted client-side before upload, so relay operators and file hosts only ever see opaque ciphertext.
+Echoes Notes (formerly *Echoes*) is part of the **Echoes** productivity suite — alongside **[Echoes Calendar](https://github.com/Lwb89dev/astraea)**, **[Echoes Tasks](https://github.com/Lwb89dev/kairos)**, and **[Echoes Gallery](https://github.com/Lwb89dev/eikon-gallery)** — built for Android with the same offline-first, privacy-first philosophy. Every note, checklist, image, and voice memo is saved locally first and stays fully usable with no connection at all. Nothing is ever published without an explicit opt-in: a note only starts syncing after you sync it once yourself — from then on, *that* note's updates ride the background sync (on launch, periodically, and on reconnect), while everything else stays local-only. Everything that leaves the device is encrypted before it goes: note content is NIP-44 self-encrypted, and image/voice attachments are AES-256-GCM encrypted client-side before upload, so relay operators and file hosts only ever see opaque ciphertext.
 
 ## The Echoes Suite
 
 | App | Role | Repository |
 | --- | --- | --- |
 | **Echoes Notes** | Encrypted notes, checklists, diary & voice memos | [`Lwb89dev/echoes`](https://github.com/Lwb89dev/echoes) |
-| **Echoes Calendar** | Offline-first private calendar & event invites | [`Lwb89dev/astraea`](https://github.com/Lwb89dev/astraea) |
+| **Echoes Calendar** | Offline-first private calendar (Formstr & NIP-52 sync) | [`Lwb89dev/astraea`](https://github.com/Lwb89dev/astraea) |
 | **Echoes Tasks** | Focused task manager with calendar integration | [`Lwb89dev/kairos`](https://github.com/Lwb89dev/kairos) |
+| **Echoes Gallery** | Private, offline-first photo & video gallery | [`Lwb89dev/eikon-gallery`](https://github.com/Lwb89dev/eikon-gallery) |
 
 ## Features
 
@@ -48,19 +49,17 @@ Echoes Notes (formerly *Echoes*) is part of the **Echoes** productivity suite �
 
 ## Getting started
 
-Prerequisites: the [Flutter SDK](https://docs.flutter.dev/get-started/install) and a configured toolchain for your target (`flutter doctor`). Android and Linux desktop are the actively built targets; the codebase is standard Flutter, so other desktop targets build too.
+Prerequisites: the [Flutter SDK](https://docs.flutter.dev/get-started/install) and a configured Android toolchain (`flutter doctor`). Echoes Notes targets Android.
 
 ```bash
 flutter pub get
 flutter gen-l10n   # generates lib/l10n/app_localizations*.dart from the .arb files
-flutter run        # add -d linux to run the desktop build
+flutter run
 ```
 
 ### Packaging
 
-- **Android**: `flutter build apk --release` produces a universal APK under `build/app/outputs/flutter-apk/app-release.apk` (do not pass `--split-per-abi`; see the `versionCode` note in `pubspec.yaml`). Release signing is read from `android/key.properties` (never committed).
-- **Debian/Ubuntu**: `./packaging/deb/build-deb.sh` builds a single `.deb` of the Linux desktop app into `dist/`.
-- **Flatpak**: a manifest for `org.echoes.echoes` lives under `flatpak/`.
+- **Android**: `flutter build apk --release` produces universal and per-ABI APKs under `build/app/outputs/flutter-apk/` (do not pass `--split-per-abi`; see the `versionCode` note in `pubspec.yaml`). Release signing is read from `android/key.properties` (never committed).
 
 ### Development
 
