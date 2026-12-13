@@ -58,13 +58,28 @@
   "checklistItemHint": "Element listy",
   "addItemButton": "Dodaj element",
   "completedItemsSection": "Ukończone ({count})",
-  "@completedItemsSection": { "placeholders": { "count": { "type": "int" } } },
+  "@completedItemsSection": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "duplicateChecklistItemMessage": "Już na tej liście, ukończone",
   "restoreChecklistItemButton": "Przywróć",
   "noteSyncedMessage": "Notatka zsynchronizowana",
   "noteSyncedFirstTimeMessage": "Notatka zsynchronizowana po raz pierwszy",
   "notePartiallySyncedMessage": "Zsynchronizowano z {accepted} z {total} przekaźników",
-  "@notePartiallySyncedMessage": { "placeholders": { "accepted": { "type": "int" }, "total": { "type": "int" } } },
+  "@notePartiallySyncedMessage": {
+    "placeholders": {
+      "accepted": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "checklistProgress": "Ukończono {done} z {total}",
   "showCompletedItemsTooltip": "Pokaż ukończone pozycje",
   "hideCompletedItemsTooltip": "Ukryj ukończone pozycje",
@@ -159,13 +174,13 @@
   "sectionLanguage": "Język",
   "langSystem": "Domyślny systemowy",
   "sectionAccount": "Konto",
-  "accountLocalOnlyMessage": "Echoes używane lokalnie — brak synchronizacji z Nostr",
+  "accountLocalOnlyMessage": "Echoes Notes używane lokalnie — brak synchronizacji z Nostr",
   "accountSignInButton": "Zaloguj się",
   "accountSignedInAs": "Zalogowano jako {npub}",
   "accountSignOutButton": "Wyloguj się",
   "accountSignOutConfirmTitle": "Wylogować się?",
   "accountSignOutConfirmBody": "Twoje notatki pozostaną na tym urządzeniu. Możesz zalogować się ponownie w dowolnym momencie.",
-  "onboardingWelcomeTitle": "Witamy w Echoes",
+  "onboardingWelcomeTitle": "Witamy w Echoes Notes",
   "onboardingIntroLocalTitle": "Twoje notatki, zawsze na Twoim urządzeniu",
   "onboardingIntroLocalBody": "Każda notatka jest najpierw zapisywana lokalnie, dzięki czemu aplikacja działa w pełni offline. Nic nie opuszcza Twojego urządzenia, chyba że zdecydujesz się na synchronizację.",
   "onboardingIntroSyncTitle": "Opcjonalna synchronizacja przez Nostr",
@@ -173,12 +188,12 @@
   "onboardingIntroEncryptionTitle": "Zawsze zaszyfrowane",
   "onboardingIntroEncryptionBody": "Notatki zsynchronizowane z Nostr są szyfrowane end-to-end, więc operatorzy przekaźników — i nikt inny — nigdy nie mogą odczytać ich zawartości.",
   "onboardingIntroAmberTitle": "Zaloguj się bez ujawniania klucza",
-  "onboardingIntroAmberBody": "Użyj Amber do logowania: Twój klucz prywatny pozostaje w Amber i nigdy nie jest udostępniany aplikacji Echoes.",
+  "onboardingIntroAmberBody": "Użyj Amber do logowania: Twój klucz prywatny pozostaje w Amber i nigdy nie jest udostępniany aplikacji Echoes Notes.",
   "onboardingIntroSecurityTitle": "Bezpieczeństwo od podstaw",
-  "onboardingIntroSecurityBody": "Twój klucz prywatny znajduje się w zaszyfrowanym magazynie kluczy urządzenia — albo, dzięki Amber, w ogóle nie dociera do Echoes. Zdjęcia i notatki głosowe są szyfrowane, zanim opuszczą urządzenie. Notatki można zablokować hasłem, a nic z tego nigdy nie trafia do kopii zapasowych telefonu.",
+  "onboardingIntroSecurityBody": "Twój klucz prywatny znajduje się w zaszyfrowanym magazynie kluczy urządzenia — albo, dzięki Amber, w ogóle nie dociera do Echoes Notes. Zdjęcia i notatki głosowe są szyfrowane, zanim opuszczą urządzenie. Notatki można zablokować hasłem, a nic z tego nigdy nie trafia do kopii zapasowych telefonu.",
   "onboardingNextButton": "Dalej",
   "onboardingBackButton": "Wstecz",
-  "onboardingSkipButton": "Pomiń — używaj Echoes tylko lokalnie",
+  "onboardingSkipButton": "Pomiń — używaj Echoes Notes tylko lokalnie",
   "onboardingRelayTitle": "Wybierz przekaźniki do synchronizacji",
   "onboardingRelayBody": "Przekaźniki to miejsca, w których przechowywane są Twoje zaszyfrowane notatki podczas synchronizacji. Dodaj jeden lub więcej — te popularne to dobry początek:",
   "onboardingFinishButton": "Rozpocznij",
@@ -217,7 +232,7 @@
   "attachmentCustomUrlLabel": "Adres URL serwera",
   "attachmentProviderHint": "Niektóre publiczne serwery (np. Primal, nostr.build) z góry odrzucają zaszyfrowane przesyłki — sprawdzają prawdziwą zawartość obrazu, którą zaszyfrowane dane nigdy nie są. Wybierz serwer Blossom przechowujący nieprzezroczyste dane albo wskaż Niestandardowy… na własny serwer.",
   "sectionSupport": "Wsparcie",
-  "supportEchoesTitle": "Wesprzyj Echoes",
+  "supportEchoesTitle": "Wesprzyj Echoes Notes",
   "lightningAddressCopied": "⚡ Skopiowano {address} do schowka",
   "cancelButton": "Anuluj",
   "passwordLabel": "Hasło",

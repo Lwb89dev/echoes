@@ -435,7 +435,7 @@ class AppLocalizationsCs extends AppLocalizations {
 
   @override
   String get accountLocalOnlyMessage =>
-      'Echoes se používá pouze lokálně — bez synchronizace s Nostr';
+      'Echoes Notes se používá pouze lokálně — bez synchronizace s Nostr';
 
   @override
   String get accountSignInButton => 'Přihlásit se';
@@ -456,7 +456,7 @@ class AppLocalizationsCs extends AppLocalizations {
       'Vaše poznámky zůstanou v tomto zařízení. Kdykoli se můžete přihlásit znovu.';
 
   @override
-  String get onboardingWelcomeTitle => 'Vítejte v Echoes';
+  String get onboardingWelcomeTitle => 'Vítejte v Echoes Notes';
 
   @override
   String get onboardingIntroLocalTitle => 'Vaše poznámky vždy ve vašem zařízení';
@@ -484,14 +484,14 @@ class AppLocalizationsCs extends AppLocalizations {
 
   @override
   String get onboardingIntroAmberBody =>
-      'Přihlaste se pomocí Amber: váš soukromý klíč zůstává v Amberu a nikdy není sdílen s Echoes.';
+      'Přihlaste se pomocí Amber: váš soukromý klíč zůstává v Amberu a nikdy není sdílen s Echoes Notes.';
 
   @override
   String get onboardingIntroSecurityTitle => 'Bezpečnost od návrhu';
 
   @override
   String get onboardingIntroSecurityBody =>
-      'Váš soukromý klíč je uložen v šifrovaném úložišti klíčů zařízení — nebo se s Amberem k Echoes vůbec nedostane. Fotky a hlasové poznámky jsou šifrovány dříve, než opustí zařízení. Poznámky lze uzamknout heslem a nic z toho není nikdy součástí zálohy telefonu.';
+      'Váš soukromý klíč je uložen v šifrovaném úložišti klíčů zařízení — nebo se s Amberem k Echoes Notes vůbec nedostane. Fotky a hlasové poznámky jsou šifrovány dříve, než opustí zařízení. Poznámky lze uzamknout heslem a nic z toho není nikdy součástí zálohy telefonu.';
 
   @override
   String get onboardingNextButton => 'Další';
@@ -500,7 +500,7 @@ class AppLocalizationsCs extends AppLocalizations {
   String get onboardingBackButton => 'Zpět';
 
   @override
-  String get onboardingSkipButton => 'Přeskočit — používat Echoes pouze lokálně';
+  String get onboardingSkipButton => 'Přeskočit — používat Echoes Notes pouze lokálně';
 
   @override
   String get onboardingRelayTitle => 'Vyberte relé pro synchronizaci';
@@ -640,7 +640,7 @@ class AppLocalizationsCs extends AppLocalizations {
   String get sectionSupport => 'Podpora';
 
   @override
-  String get supportEchoesTitle => 'Podpořte Echoes';
+  String get supportEchoesTitle => 'Podpořte Echoes Notes';
 
   @override
   String lightningAddressCopied(String address) {

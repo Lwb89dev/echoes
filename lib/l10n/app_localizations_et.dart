@@ -433,7 +433,8 @@ class AppLocalizationsEt extends AppLocalizations {
   String get sectionAccount => 'Konto';
 
   @override
-  String get accountLocalOnlyMessage => 'Echoes kasutamine kohalikult — Nostriga ei sünkroonita';
+  String get accountLocalOnlyMessage =>
+      'Echoes Notes kasutamine kohalikult — Nostriga ei sünkroonita';
 
   @override
   String get accountSignInButton => 'Logi sisse';
@@ -454,7 +455,7 @@ class AppLocalizationsEt extends AppLocalizations {
       'Sinu märkmed jäävad sellesse seadmesse. Saad igal ajal uuesti sisse logida.';
 
   @override
-  String get onboardingWelcomeTitle => 'Tere tulemast Echoesisse';
+  String get onboardingWelcomeTitle => 'Tere tulemast Echoes Notesi';
 
   @override
   String get onboardingIntroLocalTitle => 'Sinu märkmed on alati sinu seadmes';
@@ -482,14 +483,14 @@ class AppLocalizationsEt extends AppLocalizations {
 
   @override
   String get onboardingIntroAmberBody =>
-      'Kasuta sisselogimiseks Amberit: sinu privaatvõti jääb Amberisse ega jagata kunagi Echoesiga.';
+      'Kasuta sisselogimiseks Amberit: sinu privaatvõti jääb Amberisse ega jagata kunagi Echoes Notesiga.';
 
   @override
   String get onboardingIntroSecurityTitle => 'Turvalisus disaini poolest';
 
   @override
   String get onboardingIntroSecurityBody =>
-      'Teie privaatvõti asub seadme krüptitud võtmehoidlas — või Amberi kasutades ei puutu see Echoesiga üldse kokku. Fotod ja häälmärkmed krüpditakse enne seadmest lahkumist. Märkmeid saab lukustada parooliga ning midagi sellest ei kaasata kunagi telefoni varukoopiatesse.';
+      'Teie privaatvõti asub seadme krüptitud võtmehoidlas — või Amberi kasutades ei puutu see Echoes Notesiga üldse kokku. Fotod ja häälmärkmed krüpditakse enne seadmest lahkumist. Märkmeid saab lukustada parooliga ning midagi sellest ei kaasata kunagi telefoni varukoopiatesse.';
 
   @override
   String get onboardingNextButton => 'Edasi';
@@ -498,7 +499,7 @@ class AppLocalizationsEt extends AppLocalizations {
   String get onboardingBackButton => 'Tagasi';
 
   @override
-  String get onboardingSkipButton => 'Jäta vahele — kasuta Echoesi ainult kohalikult';
+  String get onboardingSkipButton => 'Jäta vahele — kasuta Echoes Notesi ainult kohalikult';
 
   @override
   String get onboardingRelayTitle => 'Vali sünkroonimiseks releed';
@@ -638,7 +639,7 @@ class AppLocalizationsEt extends AppLocalizations {
   String get sectionSupport => 'Toetus';
 
   @override
-  String get supportEchoesTitle => 'Toeta Echoesi';
+  String get supportEchoesTitle => 'Toeta Echoes Notesi';
 
   @override
   String lightningAddressCopied(String address) {

@@ -1,4 +1,4 @@
-# Linux desktop integration — progress checklist
+# Echoes Notes Linux desktop integration — progress checklist
 
 Tracks the phased implementation. Update at the end of every phase.
 Architecture and ADRs: `docs/linux-architecture.md`.
@@ -85,7 +85,7 @@ but the wire fields stay local-only until it does.
 ## Phase 8 — Shell frontends
 
 - [ ] GNOME Shell extension (GJS): search + pinned + recent + new/checklist
-      /paste-clipboard + "Open Echoes". Lint + mock D-Bus tests + written
+      /paste-clipboard + "Open Echoes Notes". Lint + mock D-Bus tests + written
       manual test plan (dev machine runs COSMIC)
 - [ ] COSMIC applet (Rust, libcosmic) against the same D-Bus API
 - [ ] GNOME Search Provider (notes in the desktop search overlay)
@@ -96,7 +96,7 @@ but the wire fields stay local-only until it does.
 - [ ] desktop entry, AppStream metainfo, systemd user unit, D-Bus
       activation, MIME + `echoes://` URI handler
 - [ ] `scripts/build-*.sh`, `install-dev.sh`, `check-versions.sh`
-- [ ] Nautilus "Send to Echoes" context menu
+- [ ] Nautilus "Send to Echoes Notes" context menu
 
 ## Phase 10 — Optional integrations
 

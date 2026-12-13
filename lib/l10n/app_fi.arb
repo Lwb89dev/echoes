@@ -58,13 +58,28 @@
   "checklistItemHint": "Listan kohde",
   "addItemButton": "Lisää kohde",
   "completedItemsSection": "Valmiit ({count})",
-  "@completedItemsSection": { "placeholders": { "count": { "type": "int" } } },
+  "@completedItemsSection": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "duplicateChecklistItemMessage": "Jo tällä listalla, valmis",
   "restoreChecklistItemButton": "Palauta",
   "noteSyncedMessage": "Muistiinpano synkronoitu",
   "noteSyncedFirstTimeMessage": "Muistiinpano synkronoitu ensimmäistä kertaa",
   "notePartiallySyncedMessage": "Synkronoitu {accepted}/{total} välittäjään",
-  "@notePartiallySyncedMessage": { "placeholders": { "accepted": { "type": "int" }, "total": { "type": "int" } } },
+  "@notePartiallySyncedMessage": {
+    "placeholders": {
+      "accepted": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "checklistProgress": "{done}/{total} valmiina",
   "showCompletedItemsTooltip": "Näytä valmiit kohdat",
   "hideCompletedItemsTooltip": "Piilota valmiit kohdat",
@@ -159,13 +174,13 @@
   "sectionLanguage": "Kieli",
   "langSystem": "Järjestelmän oletus",
   "sectionAccount": "Tili",
-  "accountLocalOnlyMessage": "Echoesia käytetään paikallisesti — ei synkronoida Nostriin",
+  "accountLocalOnlyMessage": "Echoes Notesia käytetään paikallisesti — ei synkronoida Nostriin",
   "accountSignInButton": "Kirjaudu sisään",
   "accountSignedInAs": "Kirjautunut käyttäjänä {npub}",
   "accountSignOutButton": "Kirjaudu ulos",
   "accountSignOutConfirmTitle": "Kirjaudutaanko ulos?",
   "accountSignOutConfirmBody": "Muistiinpanosi säilyvät tässä laitteessa. Voit kirjautua sisään uudelleen milloin tahansa.",
-  "onboardingWelcomeTitle": "Tervetuloa Echoesiin",
+  "onboardingWelcomeTitle": "Tervetuloa Echoes Notesiin",
   "onboardingIntroLocalTitle": "Muistiinpanosi ovat aina laitteellasi",
   "onboardingIntroLocalBody": "Jokainen muistiinpano tallennetaan ensin paikallisesti, joten sovellus toimii täysin offline-tilassa. Mikään ei poistu laitteeltasi, ellet valitse synkronointia.",
   "onboardingIntroSyncTitle": "Valinnainen synkronointi Nostrin kautta",
@@ -173,12 +188,12 @@
   "onboardingIntroEncryptionTitle": "Aina salattu",
   "onboardingIntroEncryptionBody": "Nostriin synkronoidut muistiinpanot ovat päästä päähän salattuja, joten releiden ylläpitäjät — tai kukaan muukaan — eivät voi koskaan lukea niiden sisältöä.",
   "onboardingIntroAmberTitle": "Kirjaudu paljastamatta avaintasi",
-  "onboardingIntroAmberBody": "Käytä Amberia kirjautumiseen: yksityinen avaimesi pysyy Amberissa eikä sitä koskaan jaeta Echoesin kanssa.",
+  "onboardingIntroAmberBody": "Käytä Amberia kirjautumiseen: yksityinen avaimesi pysyy Amberissa eikä sitä koskaan jaeta Echoes Notesin kanssa.",
   "onboardingIntroSecurityTitle": "Turvallisuus alusta asti",
-  "onboardingIntroSecurityBody": "Yksityinen avaimesi säilyy laitteesi salatussa avainsäilössä — tai Amberin kanssa se ei koskaan kosketa Echoesia lainkaan. Kuvat ja äänimuistiinpanot salataan ennen kuin ne poistuvat laitteestasi. Muistiinpanot voi lukita salasanalla, eikä mikään näistä koskaan sisälly puhelimen varmuuskopioihin.",
+  "onboardingIntroSecurityBody": "Yksityinen avaimesi säilyy laitteesi salatussa avainsäilössä — tai Amberin kanssa se ei koskaan kosketa Echoes Notesia lainkaan. Kuvat ja äänimuistiinpanot salataan ennen kuin ne poistuvat laitteestasi. Muistiinpanot voi lukita salasanalla, eikä mikään näistä koskaan sisälly puhelimen varmuuskopioihin.",
   "onboardingNextButton": "Seuraava",
   "onboardingBackButton": "Takaisin",
-  "onboardingSkipButton": "Ohita — käytä Echoesia vain paikallisesti",
+  "onboardingSkipButton": "Ohita — käytä Echoes Notesia vain paikallisesti",
   "onboardingRelayTitle": "Valitse relet synkronointiin",
   "onboardingRelayBody": "Releihin tallennetaan salatut muistiinpanosi synkronoinnin yhteydessä. Lisää yksi tai useampi — nämä suositut ovat hyvä alku:",
   "onboardingFinishButton": "Aloita",
@@ -217,7 +232,7 @@
   "attachmentCustomUrlLabel": "Palvelimen URL-osoite",
   "attachmentProviderHint": "Jotkin julkiset palvelimet (esim. Primal, nostr.build) hylkäävät salatut lataukset suoraan — ne tarkistavat aidon kuvasisällön, jota salattu data ei koskaan ole. Suosi Blossom-palvelinta, joka tallentaa läpinäkymätöntä dataa, tai osoita Mukautettu… omaan palvelimeesi.",
   "sectionSupport": "Tuki",
-  "supportEchoesTitle": "Tue Echoesia",
+  "supportEchoesTitle": "Tue Echoes Notesia",
   "lightningAddressCopied": "⚡ {address} kopioitu leikepöydälle",
   "cancelButton": "Peruuta",
   "passwordLabel": "Salasana",

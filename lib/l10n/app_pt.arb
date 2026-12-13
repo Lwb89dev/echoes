@@ -58,13 +58,28 @@
   "checklistItemHint": "Item da lista",
   "addItemButton": "Adicionar item",
   "completedItemsSection": "Concluídos ({count})",
-  "@completedItemsSection": { "placeholders": { "count": { "type": "int" } } },
+  "@completedItemsSection": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "duplicateChecklistItemMessage": "Já nesta lista, concluído",
   "restoreChecklistItemButton": "Restaurar",
   "noteSyncedMessage": "Nota sincronizada",
   "noteSyncedFirstTimeMessage": "Nota sincronizada pela primeira vez",
   "notePartiallySyncedMessage": "Sincronizada em {accepted} de {total} relés",
-  "@notePartiallySyncedMessage": { "placeholders": { "accepted": { "type": "int" }, "total": { "type": "int" } } },
+  "@notePartiallySyncedMessage": {
+    "placeholders": {
+      "accepted": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "checklistProgress": "{done} de {total} concluídos",
   "showCompletedItemsTooltip": "Mostrar itens concluídos",
   "hideCompletedItemsTooltip": "Ocultar itens concluídos",
@@ -159,13 +174,13 @@
   "sectionLanguage": "Idioma",
   "langSystem": "Predefinição do sistema",
   "sectionAccount": "Conta",
-  "accountLocalOnlyMessage": "A usar o Echoes localmente — não sincronizado com o Nostr",
+  "accountLocalOnlyMessage": "A usar o Echoes Notes localmente — não sincronizado com o Nostr",
   "accountSignInButton": "Iniciar sessão",
   "accountSignedInAs": "Sessão iniciada como {npub}",
   "accountSignOutButton": "Terminar sessão",
   "accountSignOutConfirmTitle": "Terminar sessão?",
   "accountSignOutConfirmBody": "As tuas notas permanecem neste dispositivo. Podes iniciar sessão novamente a qualquer momento.",
-  "onboardingWelcomeTitle": "Bem-vindo ao Echoes",
+  "onboardingWelcomeTitle": "Bem-vindo ao Echoes Notes",
   "onboardingIntroLocalTitle": "As tuas notas, sempre no teu dispositivo",
   "onboardingIntroLocalBody": "Cada nota é guardada primeiro localmente, pelo que a app funciona totalmente offline. Nada sai do teu dispositivo, a menos que escolhas sincronizar.",
   "onboardingIntroSyncTitle": "Sincronização opcional via Nostr",
@@ -173,12 +188,12 @@
   "onboardingIntroEncryptionTitle": "Sempre encriptadas",
   "onboardingIntroEncryptionBody": "As notas sincronizadas com o Nostr são encriptadas de ponta a ponta, pelo que os operadores de relay — e mais ninguém — podem alguma vez ler o seu conteúdo.",
   "onboardingIntroAmberTitle": "Inicia sessão sem expor a tua chave",
-  "onboardingIntroAmberBody": "Usa o Amber para iniciar sessão: a tua chave privada permanece no Amber e nunca é partilhada com o Echoes.",
+  "onboardingIntroAmberBody": "Usa o Amber para iniciar sessão: a tua chave privada permanece no Amber e nunca é partilhada com o Echoes Notes.",
   "onboardingIntroSecurityTitle": "Segurança desde a conceção",
-  "onboardingIntroSecurityBody": "A sua chave privada reside no armazenamento de chaves encriptado do seu dispositivo — ou, com o Amber, nunca chega a tocar no Echoes. As fotos e notas de voz são encriptadas antes de saírem do seu dispositivo. As notas podem ser bloqueadas com uma palavra-passe, e nada disto é incluído nas cópias de segurança do telemóvel.",
+  "onboardingIntroSecurityBody": "A sua chave privada reside no armazenamento de chaves encriptado do seu dispositivo — ou, com o Amber, nunca chega a tocar no Echoes Notes. As fotos e notas de voz são encriptadas antes de saírem do seu dispositivo. As notas podem ser bloqueadas com uma palavra-passe, e nada disto é incluído nas cópias de segurança do telemóvel.",
   "onboardingNextButton": "Seguinte",
   "onboardingBackButton": "Anterior",
-  "onboardingSkipButton": "Saltar — usar o Echoes apenas localmente",
+  "onboardingSkipButton": "Saltar — usar o Echoes Notes apenas localmente",
   "onboardingRelayTitle": "Escolhe relays para sincronização",
   "onboardingRelayBody": "Os relays são onde as tuas notas encriptadas são guardadas quando sincronizas. Adiciona um ou mais — estes populares são um bom começo:",
   "onboardingFinishButton": "Começar",
@@ -217,7 +232,7 @@
   "attachmentCustomUrlLabel": "URL do servidor",
   "attachmentProviderHint": "Alguns servidores públicos (p. ex. Primal, nostr.build) rejeitam envios cifrados — validam conteúdo de imagem real, o que dados cifrados nunca são. Prefira um servidor Blossom que guarde dados opacos, ou aponte Personalizado… para um auto-hospedado.",
   "sectionSupport": "Apoio",
-  "supportEchoesTitle": "Apoiar o Echoes",
+  "supportEchoesTitle": "Apoiar o Echoes Notes",
   "lightningAddressCopied": "⚡ {address} copiado para a área de transferência",
   "cancelButton": "Cancelar",
   "passwordLabel": "Palavra-passe",

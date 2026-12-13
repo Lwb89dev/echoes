@@ -58,13 +58,28 @@
   "checklistItemHint": "Stavka popisa",
   "addItemButton": "Dodaj stavku",
   "completedItemsSection": "Završeno ({count})",
-  "@completedItemsSection": { "placeholders": { "count": { "type": "int" } } },
+  "@completedItemsSection": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "duplicateChecklistItemMessage": "Već je na popisu, završeno",
   "restoreChecklistItemButton": "Vrati",
   "noteSyncedMessage": "Bilješka sinkronizirana",
   "noteSyncedFirstTimeMessage": "Bilješka prvi put sinkronizirana",
   "notePartiallySyncedMessage": "Sinkronizirano na {accepted} od {total} releja",
-  "@notePartiallySyncedMessage": { "placeholders": { "accepted": { "type": "int" }, "total": { "type": "int" } } },
+  "@notePartiallySyncedMessage": {
+    "placeholders": {
+      "accepted": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "checklistProgress": "Dovršeno {done} od {total}",
   "showCompletedItemsTooltip": "Prikaži dovršene stavke",
   "hideCompletedItemsTooltip": "Sakrij dovršene stavke",
@@ -159,13 +174,13 @@
   "sectionLanguage": "Jezik",
   "langSystem": "Zadano sustavom",
   "sectionAccount": "Račun",
-  "accountLocalOnlyMessage": "Echoes se koristi lokalno — bez sinkronizacije s Nostrom",
+  "accountLocalOnlyMessage": "Echoes Notes se koristi lokalno — bez sinkronizacije s Nostrom",
   "accountSignInButton": "Prijava",
   "accountSignedInAs": "Prijavljeni ste kao {npub}",
   "accountSignOutButton": "Odjava",
   "accountSignOutConfirmTitle": "Odjaviti se?",
   "accountSignOutConfirmBody": "Vaše bilješke ostaju na ovom uređaju. Možete se ponovno prijaviti u bilo kojem trenutku.",
-  "onboardingWelcomeTitle": "Dobrodošli u Echoes",
+  "onboardingWelcomeTitle": "Dobrodošli u Echoes Notes",
   "onboardingIntroLocalTitle": "Vaše bilješke, uvijek na vašem uređaju",
   "onboardingIntroLocalBody": "Svaka bilješka prvo se sprema lokalno, tako da aplikacija radi potpuno izvanmrežno. Ništa ne napušta vaš uređaj osim ako ne odaberete sinkronizaciju.",
   "onboardingIntroSyncTitle": "Neobavezna sinkronizacija putem Nostra",
@@ -173,12 +188,12 @@
   "onboardingIntroEncryptionTitle": "Uvijek šifrirano",
   "onboardingIntroEncryptionBody": "Bilješke sinkronizirane s Nostrom su end-to-end šifrirane, tako da operateri releja — kao ni bilo tko drugi — nikada ne mogu pročitati njihov sadržaj.",
   "onboardingIntroAmberTitle": "Prijavite se bez otkrivanja ključa",
-  "onboardingIntroAmberBody": "Koristite Amber za prijavu: vaš privatni ključ ostaje u Amberu i nikada se ne dijeli s Echoesom.",
+  "onboardingIntroAmberBody": "Koristite Amber za prijavu: vaš privatni ključ ostaje u Amberu i nikada se ne dijeli s Echoes Notesom.",
   "onboardingIntroSecurityTitle": "Sigurnost po dizajnu",
-  "onboardingIntroSecurityBody": "Vaš privatni ključ nalazi se u šifriranom spremištu ključeva vašeg uređaja — ili, uz Amber, uopće ne dolazi u dodir s Echoesom. Fotografije i glasovne bilješke šifriraju se prije nego što ikada napuste vaš uređaj. Bilješke se mogu zaključati lozinkom, a ništa od toga nikada se ne uključuje u sigurnosne kopije telefona.",
+  "onboardingIntroSecurityBody": "Vaš privatni ključ nalazi se u šifriranom spremištu ključeva vašeg uređaja — ili, uz Amber, uopće ne dolazi u dodir s Echoes Notesom. Fotografije i glasovne bilješke šifriraju se prije nego što ikada napuste vaš uređaj. Bilješke se mogu zaključati lozinkom, a ništa od toga nikada se ne uključuje u sigurnosne kopije telefona.",
   "onboardingNextButton": "Dalje",
   "onboardingBackButton": "Natrag",
-  "onboardingSkipButton": "Preskoči — koristi Echoes samo lokalno",
+  "onboardingSkipButton": "Preskoči — koristi Echoes Notes samo lokalno",
   "onboardingRelayTitle": "Odaberite releje za sinkronizaciju",
   "onboardingRelayBody": "Releji su mjesto gdje se pohranjuju vaše šifrirane bilješke prilikom sinkronizacije. Dodajte jedan ili više — ovi popularni su dobar početak:",
   "onboardingFinishButton": "Započni",
@@ -217,7 +232,7 @@
   "attachmentCustomUrlLabel": "URL poslužitelja",
   "attachmentProviderHint": "Neki javni poslužitelji (npr. Primal, nostr.build) odbijaju šifrirane prijenose — provjeravaju stvarni sadržaj slike, što šifrirani podaci nikad nisu. Radije odaberite Blossom poslužitelj koji sprema neprozirne podatke ili usmjerite Prilagođeno… na vlastiti.",
   "sectionSupport": "Podrška",
-  "supportEchoesTitle": "Podrži Echoes",
+  "supportEchoesTitle": "Podrži Echoes Notes",
   "lightningAddressCopied": "⚡ {address} kopirano u međuspremnik",
   "cancelButton": "Odustani",
   "passwordLabel": "Lozinka",

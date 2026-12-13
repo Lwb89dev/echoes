@@ -1,6 +1,6 @@
 {
-    "name": "Echoes",
-    "short_name": "Echoes",
+    "name": "Echoes Notes",
+    "short_name": "Notes",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#FCF8F0",

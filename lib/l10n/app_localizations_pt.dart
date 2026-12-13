@@ -436,7 +436,8 @@ class AppLocalizationsPt extends AppLocalizations {
   String get sectionAccount => 'Conta';
 
   @override
-  String get accountLocalOnlyMessage => 'A usar o Echoes localmente — não sincronizado com o Nostr';
+  String get accountLocalOnlyMessage =>
+      'A usar o Echoes Notes localmente — não sincronizado com o Nostr';
 
   @override
   String get accountSignInButton => 'Iniciar sessão';
@@ -457,7 +458,7 @@ class AppLocalizationsPt extends AppLocalizations {
       'As tuas notas permanecem neste dispositivo. Podes iniciar sessão novamente a qualquer momento.';
 
   @override
-  String get onboardingWelcomeTitle => 'Bem-vindo ao Echoes';
+  String get onboardingWelcomeTitle => 'Bem-vindo ao Echoes Notes';
 
   @override
   String get onboardingIntroLocalTitle => 'As tuas notas, sempre no teu dispositivo';
@@ -485,14 +486,14 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get onboardingIntroAmberBody =>
-      'Usa o Amber para iniciar sessão: a tua chave privada permanece no Amber e nunca é partilhada com o Echoes.';
+      'Usa o Amber para iniciar sessão: a tua chave privada permanece no Amber e nunca é partilhada com o Echoes Notes.';
 
   @override
   String get onboardingIntroSecurityTitle => 'Segurança desde a conceção';
 
   @override
   String get onboardingIntroSecurityBody =>
-      'A sua chave privada reside no armazenamento de chaves encriptado do seu dispositivo — ou, com o Amber, nunca chega a tocar no Echoes. As fotos e notas de voz são encriptadas antes de saírem do seu dispositivo. As notas podem ser bloqueadas com uma palavra-passe, e nada disto é incluído nas cópias de segurança do telemóvel.';
+      'A sua chave privada reside no armazenamento de chaves encriptado do seu dispositivo — ou, com o Amber, nunca chega a tocar no Echoes Notes. As fotos e notas de voz são encriptadas antes de saírem do seu dispositivo. As notas podem ser bloqueadas com uma palavra-passe, e nada disto é incluído nas cópias de segurança do telemóvel.';
 
   @override
   String get onboardingNextButton => 'Seguinte';
@@ -501,7 +502,7 @@ class AppLocalizationsPt extends AppLocalizations {
   String get onboardingBackButton => 'Anterior';
 
   @override
-  String get onboardingSkipButton => 'Saltar — usar o Echoes apenas localmente';
+  String get onboardingSkipButton => 'Saltar — usar o Echoes Notes apenas localmente';
 
   @override
   String get onboardingRelayTitle => 'Escolhe relays para sincronização';
@@ -643,7 +644,7 @@ class AppLocalizationsPt extends AppLocalizations {
   String get sectionSupport => 'Apoio';
 
   @override
-  String get supportEchoesTitle => 'Apoiar o Echoes';
+  String get supportEchoesTitle => 'Apoiar o Echoes Notes';
 
   @override
   String lightningAddressCopied(String address) {

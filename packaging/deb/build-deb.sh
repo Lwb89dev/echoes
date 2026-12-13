@@ -53,7 +53,7 @@ install -d "$STAGE/usr/share/applications"
 cat > "$STAGE/usr/share/applications/$APP_ID.desktop" <<DESKTOP
 [Desktop Entry]
 Type=Application
-Name=Echoes
+Name=Echoes Notes
 GenericName=Notes
 Comment=Offline-first, end-to-end encrypted notes synced over Nostr
 Exec=echoes %U
@@ -69,7 +69,7 @@ install -d "$STAGE/etc/xdg/autostart"
 cat > "$STAGE/etc/xdg/autostart/$APP_ID.desktop" <<AUTOSTART
 [Desktop Entry]
 Type=Application
-Name=Echoes
+Name=Echoes Notes
 Comment=Offline-first, end-to-end encrypted notes synced over Nostr
 Exec=echoes
 Icon=$APP_ID
@@ -109,7 +109,7 @@ Installed-Size: $INSTALLED_KB
 Depends: libgtk-3-0 | libgtk-3-0t64, libglib2.0-0 | libglib2.0-0t64, libsecret-1-0
 Homepage: https://github.com/Lwb89dev/echoes
 Description: Offline-first, end-to-end encrypted notes over Nostr
- Echoes is a note-taking app that keeps every note, checklist, diary entry
+ Echoes Notes is a note-taking app that keeps every note, checklist, diary entry
  and voice memo on your device first and syncs — encrypted end to end — over
  the Nostr protocol, on your terms. Note content is NIP-44 self-encrypted and
  attachments are AES-256-GCM encrypted client-side before upload, so relays

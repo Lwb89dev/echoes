@@ -428,7 +428,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get sectionAccount => '账户';
 
   @override
-  String get accountLocalOnlyMessage => '正在本地使用 Echoes——未与 Nostr 同步';
+  String get accountLocalOnlyMessage => '正在本地使用 Echoes Notes——未与 Nostr 同步';
 
   @override
   String get accountSignInButton => '登录';
@@ -448,7 +448,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get accountSignOutConfirmBody => '您的笔记将保留在此设备上。您可以随时重新登录。';
 
   @override
-  String get onboardingWelcomeTitle => '欢迎使用 Echoes';
+  String get onboardingWelcomeTitle => '欢迎使用 Echoes Notes';
 
   @override
   String get onboardingIntroLocalTitle => '您的笔记，始终在您的设备上';
@@ -472,14 +472,14 @@ class AppLocalizationsZh extends AppLocalizations {
   String get onboardingIntroAmberTitle => '登录时无需暴露您的密钥';
 
   @override
-  String get onboardingIntroAmberBody => '使用 Amber 登录：您的私钥保留在 Amber 中，绝不会与 Echoes 共享。';
+  String get onboardingIntroAmberBody => '使用 Amber 登录：您的私钥保留在 Amber 中，绝不会与 Echoes Notes 共享。';
 
   @override
   String get onboardingIntroSecurityTitle => '设计即安全';
 
   @override
   String get onboardingIntroSecurityBody =>
-      '您的私钥保存在设备的加密密钥库中——如果使用 Amber，则完全不会接触 Echoes。照片和语音笔记在离开设备之前就已加密。笔记可以用密码锁定，且这些内容永远不会包含在手机备份中。';
+      '您的私钥保存在设备的加密密钥库中——如果使用 Amber，则完全不会接触 Echoes Notes。照片和语音笔记在离开设备之前就已加密。笔记可以用密码锁定，且这些内容永远不会包含在手机备份中。';
 
   @override
   String get onboardingNextButton => '下一步';
@@ -488,7 +488,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get onboardingBackButton => '返回';
 
   @override
-  String get onboardingSkipButton => '跳过——仅在本地使用 Echoes';
+  String get onboardingSkipButton => '跳过——仅在本地使用 Echoes Notes';
 
   @override
   String get onboardingRelayTitle => '选择用于同步的中继';
@@ -624,7 +624,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get sectionSupport => '支持';
 
   @override
-  String get supportEchoesTitle => '支持 Echoes';
+  String get supportEchoesTitle => '支持 Echoes Notes';
 
   @override
   String lightningAddressCopied(String address) {

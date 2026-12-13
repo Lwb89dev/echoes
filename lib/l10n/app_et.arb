@@ -58,13 +58,28 @@
   "checklistItemHint": "Nimekirja punkt",
   "addItemButton": "Lisa punkt",
   "completedItemsSection": "Tehtud ({count})",
-  "@completedItemsSection": { "placeholders": { "count": { "type": "int" } } },
+  "@completedItemsSection": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "duplicateChecklistItemMessage": "Juba selles loendis, tehtud",
   "restoreChecklistItemButton": "Taasta",
   "noteSyncedMessage": "Märkus sünkroonitud",
   "noteSyncedFirstTimeMessage": "Märkus esmakordselt sünkroonitud",
   "notePartiallySyncedMessage": "Sünkroonitud {accepted}/{total} releega",
-  "@notePartiallySyncedMessage": { "placeholders": { "accepted": { "type": "int" }, "total": { "type": "int" } } },
+  "@notePartiallySyncedMessage": {
+    "placeholders": {
+      "accepted": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "checklistProgress": "{done}/{total} tehtud",
   "showCompletedItemsTooltip": "Näita tehtud üksusi",
   "hideCompletedItemsTooltip": "Peida tehtud üksused",
@@ -159,13 +174,13 @@
   "sectionLanguage": "Keel",
   "langSystem": "Süsteemi vaikeseade",
   "sectionAccount": "Konto",
-  "accountLocalOnlyMessage": "Echoes kasutamine kohalikult — Nostriga ei sünkroonita",
+  "accountLocalOnlyMessage": "Echoes Notes kasutamine kohalikult — Nostriga ei sünkroonita",
   "accountSignInButton": "Logi sisse",
   "accountSignedInAs": "Sisse logitud kui {npub}",
   "accountSignOutButton": "Logi välja",
   "accountSignOutConfirmTitle": "Kas logida välja?",
   "accountSignOutConfirmBody": "Sinu märkmed jäävad sellesse seadmesse. Saad igal ajal uuesti sisse logida.",
-  "onboardingWelcomeTitle": "Tere tulemast Echoesisse",
+  "onboardingWelcomeTitle": "Tere tulemast Echoes Notesi",
   "onboardingIntroLocalTitle": "Sinu märkmed on alati sinu seadmes",
   "onboardingIntroLocalBody": "Iga märge salvestatakse kõigepealt kohalikult, nii et rakendus töötab täielikult võrguühenduseta. Miski ei lahku sinu seadmest, kui sa ei vali sünkroonimist.",
   "onboardingIntroSyncTitle": "Valikuline sünkroonimine Nostri kaudu",
@@ -173,12 +188,12 @@
   "onboardingIntroEncryptionTitle": "Alati krüptitud",
   "onboardingIntroEncryptionBody": "Nostriga sünkroonitud märkmed on otsast lõpuni krüptitud, nii et releede haldajad — ega keegi teine — ei saa kunagi nende sisu lugeda.",
   "onboardingIntroAmberTitle": "Logi sisse ilma võtit paljastamata",
-  "onboardingIntroAmberBody": "Kasuta sisselogimiseks Amberit: sinu privaatvõti jääb Amberisse ega jagata kunagi Echoesiga.",
+  "onboardingIntroAmberBody": "Kasuta sisselogimiseks Amberit: sinu privaatvõti jääb Amberisse ega jagata kunagi Echoes Notesiga.",
   "onboardingIntroSecurityTitle": "Turvalisus disaini poolest",
-  "onboardingIntroSecurityBody": "Teie privaatvõti asub seadme krüptitud võtmehoidlas — või Amberi kasutades ei puutu see Echoesiga üldse kokku. Fotod ja häälmärkmed krüpditakse enne seadmest lahkumist. Märkmeid saab lukustada parooliga ning midagi sellest ei kaasata kunagi telefoni varukoopiatesse.",
+  "onboardingIntroSecurityBody": "Teie privaatvõti asub seadme krüptitud võtmehoidlas — või Amberi kasutades ei puutu see Echoes Notesiga üldse kokku. Fotod ja häälmärkmed krüpditakse enne seadmest lahkumist. Märkmeid saab lukustada parooliga ning midagi sellest ei kaasata kunagi telefoni varukoopiatesse.",
   "onboardingNextButton": "Edasi",
   "onboardingBackButton": "Tagasi",
-  "onboardingSkipButton": "Jäta vahele — kasuta Echoesi ainult kohalikult",
+  "onboardingSkipButton": "Jäta vahele — kasuta Echoes Notesi ainult kohalikult",
   "onboardingRelayTitle": "Vali sünkroonimiseks releed",
   "onboardingRelayBody": "Releed on kohad, kuhu sinu krüptitud märkmed sünkroonimisel salvestatakse. Lisa üks või mitu — need populaarsed on hea algus:",
   "onboardingFinishButton": "Alusta",
@@ -217,7 +232,7 @@
   "attachmentCustomUrlLabel": "Serveri URL",
   "attachmentProviderHint": "Mõned avalikud serverid (nt Primal, nostr.build) lükkavad krüptitud üleslaadimised tagasi — nad kontrollivad päris pildisisu, mida krüptitud andmed kunagi pole. Eelista Blossomi serverit, mis salvestab läbipaistmatuid andmeid, või suuna „Kohandatud…“ oma serverile.",
   "sectionSupport": "Toetus",
-  "supportEchoesTitle": "Toeta Echoesi",
+  "supportEchoesTitle": "Toeta Echoes Notesi",
   "lightningAddressCopied": "⚡ {address} kopeeriti lõikelauale",
   "cancelButton": "Tühista",
   "passwordLabel": "Parool",

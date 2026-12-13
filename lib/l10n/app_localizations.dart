@@ -923,7 +923,7 @@ abstract class AppLocalizations {
   /// No description provided for @accountLocalOnlyMessage.
   ///
   /// In en, this message translates to:
-  /// **'Using Echoes locally — not synced to Nostr'**
+  /// **'Using Echoes Notes locally — not synced to Nostr'**
   String get accountLocalOnlyMessage;
 
   /// No description provided for @accountSignInButton.
@@ -959,7 +959,7 @@ abstract class AppLocalizations {
   /// No description provided for @onboardingWelcomeTitle.
   ///
   /// In en, this message translates to:
-  /// **'Welcome to Echoes'**
+  /// **'Welcome to Echoes Notes'**
   String get onboardingWelcomeTitle;
 
   /// No description provided for @onboardingIntroLocalTitle.
@@ -1007,7 +1007,7 @@ abstract class AppLocalizations {
   /// No description provided for @onboardingIntroAmberBody.
   ///
   /// In en, this message translates to:
-  /// **'Use Amber to sign in: your private key stays in Amber and is never shared with Echoes.'**
+  /// **'Use Amber to sign in: your private key stays in Amber and is never shared with Echoes Notes.'**
   String get onboardingIntroAmberBody;
 
   /// No description provided for @onboardingIntroSecurityTitle.
@@ -1019,7 +1019,7 @@ abstract class AppLocalizations {
   /// No description provided for @onboardingIntroSecurityBody.
   ///
   /// In en, this message translates to:
-  /// **'Your private key lives in your device\'s encrypted keystore — or, with Amber, never touches Echoes at all. Photos and voice notes are encrypted before they ever leave your device. Notes can be locked with a password, and none of it is ever included in phone backups.'**
+  /// **'Your private key lives in your device\'s encrypted keystore — or, with Amber, never touches Echoes Notes at all. Photos and voice notes are encrypted before they ever leave your device. Notes can be locked with a password, and none of it is ever included in phone backups.'**
   String get onboardingIntroSecurityBody;
 
   /// No description provided for @onboardingNextButton.
@@ -1037,7 +1037,7 @@ abstract class AppLocalizations {
   /// No description provided for @onboardingSkipButton.
   ///
   /// In en, this message translates to:
-  /// **'Skip — use Echoes locally only'**
+  /// **'Skip — use Echoes Notes locally only'**
   String get onboardingSkipButton;
 
   /// No description provided for @onboardingRelayTitle.
@@ -1271,7 +1271,7 @@ abstract class AppLocalizations {
   /// No description provided for @supportEchoesTitle.
   ///
   /// In en, this message translates to:
-  /// **'Support Echoes'**
+  /// **'Support Echoes Notes'**
   String get supportEchoesTitle;
 
   /// No description provided for @lightningAddressCopied.

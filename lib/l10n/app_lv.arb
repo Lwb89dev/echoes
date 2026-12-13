@@ -58,13 +58,28 @@
   "checklistItemHint": "Saraksta vienums",
   "addItemButton": "Pievienot vienumu",
   "completedItemsSection": "Pabeigti ({count})",
-  "@completedItemsSection": { "placeholders": { "count": { "type": "int" } } },
+  "@completedItemsSection": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "duplicateChecklistItemMessage": "Jau šajā sarakstā, pabeigts",
   "restoreChecklistItemButton": "Atjaunot",
   "noteSyncedMessage": "Piezīme sinhronizēta",
   "noteSyncedFirstTimeMessage": "Piezīme sinhronizēta pirmo reizi",
   "notePartiallySyncedMessage": "Sinhronizēts ar {accepted} no {total} relejiem",
-  "@notePartiallySyncedMessage": { "placeholders": { "accepted": { "type": "int" }, "total": { "type": "int" } } },
+  "@notePartiallySyncedMessage": {
+    "placeholders": {
+      "accepted": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "checklistProgress": "Pabeigti {done} no {total}",
   "showCompletedItemsTooltip": "Rādīt pabeigtos punktus",
   "hideCompletedItemsTooltip": "Slēpt pabeigtos punktus",
@@ -159,13 +174,13 @@
   "sectionLanguage": "Valoda",
   "langSystem": "Sistēmas noklusējums",
   "sectionAccount": "Konts",
-  "accountLocalOnlyMessage": "Echoes tiek izmantots lokāli — bez sinhronizācijas ar Nostr",
+  "accountLocalOnlyMessage": "Echoes Notes tiek izmantots lokāli — bez sinhronizācijas ar Nostr",
   "accountSignInButton": "Pierakstīties",
   "accountSignedInAs": "Pierakstījies kā {npub}",
   "accountSignOutButton": "Izrakstīties",
   "accountSignOutConfirmTitle": "Vai izrakstīties?",
   "accountSignOutConfirmBody": "Jūsu piezīmes paliks šajā ierīcē. Varat pierakstīties atkārtoti jebkurā laikā.",
-  "onboardingWelcomeTitle": "Laipni lūdzam Echoes",
+  "onboardingWelcomeTitle": "Laipni lūdzam Echoes Notes",
   "onboardingIntroLocalTitle": "Jūsu piezīmes vienmēr jūsu ierīcē",
   "onboardingIntroLocalBody": "Katra piezīme vispirms tiek saglabāta lokāli, tāpēc lietotne darbojas pilnībā bezsaistē. Nekas nepamet jūsu ierīci, ja vien neizvēlaties to sinhronizēt.",
   "onboardingIntroSyncTitle": "Neobligāta sinhronizācija caur Nostr",
@@ -173,12 +188,12 @@
   "onboardingIntroEncryptionTitle": "Vienmēr šifrēts",
   "onboardingIntroEncryptionBody": "Ar Nostr sinhronizētās piezīmes ir šifrētas no gala līdz galam, tāpēc releju operatori — un ikviens cits — nekad nevar izlasīt to saturu.",
   "onboardingIntroAmberTitle": "Pierakstieties, neatklājot savu atslēgu",
-  "onboardingIntroAmberBody": "Izmantojiet Amber, lai pierakstītos: jūsu privātā atslēga paliek Amber lietotnē un nekad netiek koplietota ar Echoes.",
+  "onboardingIntroAmberBody": "Izmantojiet Amber, lai pierakstītos: jūsu privātā atslēga paliek Amber lietotnē un nekad netiek koplietota ar Echoes Notes.",
   "onboardingIntroSecurityTitle": "Drošība pēc dizaina",
-  "onboardingIntroSecurityBody": "Jūsu privātā atslēga atrodas ierīces šifrētajā atslēgu krātuvē — vai, izmantojot Amber, vispār nekad nesaskaras ar Echoes. Fotoattēli un balss piezīmes tiek šifrētas, pirms tās pamet jūsu ierīci. Piezīmes var bloķēt ar paroli, un nekas no tā nekad netiek iekļauts tālruņa dublējumos.",
+  "onboardingIntroSecurityBody": "Jūsu privātā atslēga atrodas ierīces šifrētajā atslēgu krātuvē — vai, izmantojot Amber, vispār nekad nesaskaras ar Echoes Notes. Fotoattēli un balss piezīmes tiek šifrētas, pirms tās pamet jūsu ierīci. Piezīmes var bloķēt ar paroli, un nekas no tā nekad netiek iekļauts tālruņa dublējumos.",
   "onboardingNextButton": "Tālāk",
   "onboardingBackButton": "Atpakaļ",
-  "onboardingSkipButton": "Izlaist — izmantot Echoes tikai lokāli",
+  "onboardingSkipButton": "Izlaist — izmantot Echoes Notes tikai lokāli",
   "onboardingRelayTitle": "Izvēlieties relejus sinhronizācijai",
   "onboardingRelayBody": "Relejos tiek glabātas jūsu šifrētās piezīmes sinhronizācijas laikā. Pievienojiet vienu vai vairākus — šie populārie ir labs sākums:",
   "onboardingFinishButton": "Sākt",
@@ -217,7 +232,7 @@
   "attachmentCustomUrlLabel": "Servera URL",
   "attachmentProviderHint": "Daži publiskie serveri (piem., Primal, nostr.build) noraida šifrētas augšupielādes — tie pārbauda īstu attēla saturu, kas šifrēti dati nekad nav. Izvēlieties Blossom serveri, kas glabā necaurspīdīgus datus, vai norādiet Pielāgots… uz savu serveri.",
   "sectionSupport": "Atbalsts",
-  "supportEchoesTitle": "Atbalsti Echoes",
+  "supportEchoesTitle": "Atbalsti Echoes Notes",
   "lightningAddressCopied": "⚡ {address} nokopēts starpliktuvē",
   "cancelButton": "Atcelt",
   "passwordLabel": "Parole",

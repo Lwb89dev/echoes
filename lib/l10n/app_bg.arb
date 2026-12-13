@@ -58,13 +58,28 @@
   "checklistItemHint": "Елемент от списъка",
   "addItemButton": "Добавяне на елемент",
   "completedItemsSection": "Завършени ({count})",
-  "@completedItemsSection": { "placeholders": { "count": { "type": "int" } } },
+  "@completedItemsSection": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "duplicateChecklistItemMessage": "Вече е в списъка, завършено",
   "restoreChecklistItemButton": "Възстанови",
   "noteSyncedMessage": "Бележката е синхронизирана",
   "noteSyncedFirstTimeMessage": "Бележката е синхронизирана за първи път",
   "notePartiallySyncedMessage": "Синхронизирана с {accepted} от {total} релета",
-  "@notePartiallySyncedMessage": { "placeholders": { "accepted": { "type": "int" }, "total": { "type": "int" } } },
+  "@notePartiallySyncedMessage": {
+    "placeholders": {
+      "accepted": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "checklistProgress": "{done} от {total} завършени",
   "showCompletedItemsTooltip": "Покажи завършените елементи",
   "hideCompletedItemsTooltip": "Скрий завършените елементи",
@@ -159,13 +174,13 @@
   "sectionLanguage": "Език",
   "langSystem": "По подразбиране на системата",
   "sectionAccount": "Акаунт",
-  "accountLocalOnlyMessage": "Echoes се използва локално — без синхронизация с Nostr",
+  "accountLocalOnlyMessage": "Echoes Notes се използва локално — без синхронизация с Nostr",
   "accountSignInButton": "Вход",
   "accountSignedInAs": "Влезли сте като {npub}",
   "accountSignOutButton": "Изход",
   "accountSignOutConfirmTitle": "Изход от акаунта?",
   "accountSignOutConfirmBody": "Бележките ви остават на това устройство. Можете да влезете отново по всяко време.",
-  "onboardingWelcomeTitle": "Добре дошли в Echoes",
+  "onboardingWelcomeTitle": "Добре дошли в Echoes Notes",
   "onboardingIntroLocalTitle": "Вашите бележки, винаги на устройството ви",
   "onboardingIntroLocalBody": "Всяка бележка се запазва първо локално, така че приложението работи изцяло офлайн. Нищо не напуска устройството ви, освен ако не изберете да го синхронизирате.",
   "onboardingIntroSyncTitle": "Незадължителна синхронизация чрез Nostr",
@@ -173,12 +188,12 @@
   "onboardingIntroEncryptionTitle": "Винаги криптирани",
   "onboardingIntroEncryptionBody": "Бележките, синхронизирани с Nostr, са end-to-end криптирани, така че операторите на релета — и всички останали — никога не могат да прочетат съдържанието им.",
   "onboardingIntroAmberTitle": "Влезте, без да разкривате ключа си",
-  "onboardingIntroAmberBody": "Използвайте Amber за вход: частният ви ключ остава в Amber и никога не се споделя с Echoes.",
+  "onboardingIntroAmberBody": "Използвайте Amber за вход: частният ви ключ остава в Amber и никога не се споделя с Echoes Notes.",
   "onboardingIntroSecurityTitle": "Сигурност по замисъл",
-  "onboardingIntroSecurityBody": "Частният ви ключ се съхранява в криптираното хранилище на устройството — или, с Amber, изобщо не докосва Echoes. Снимките и гласовите бележки се криптират, преди да напуснат устройството ви. Бележките могат да се заключат с парола и нищо от това никога не се включва в резервни копия на телефона.",
+  "onboardingIntroSecurityBody": "Частният ви ключ се съхранява в криптираното хранилище на устройството — или, с Amber, изобщо не докосва Echoes Notes. Снимките и гласовите бележки се криптират, преди да напуснат устройството ви. Бележките могат да се заключат с парола и нищо от това никога не се включва в резервни копия на телефона.",
   "onboardingNextButton": "Напред",
   "onboardingBackButton": "Назад",
-  "onboardingSkipButton": "Пропусни — използвай Echoes само локално",
+  "onboardingSkipButton": "Пропусни — използвай Echoes Notes само локално",
   "onboardingRelayTitle": "Изберете релета за синхронизация",
   "onboardingRelayBody": "Релетата са мястото, където се съхраняват криптираните ви бележки при синхронизация. Добавете едно или повече — тези популярни са добро начало:",
   "onboardingFinishButton": "Започни",
@@ -217,7 +232,7 @@
   "attachmentCustomUrlLabel": "URL адрес на сървъра",
   "attachmentProviderHint": "Някои публични сървъри (напр. Primal, nostr.build) отхвърлят шифрованите качвания — те проверяват дали съдържанието е истинско изображение, а шифрованите данни никога не са. Предпочетете Blossom сървър, който съхранява непрозрачни данни, или насочете „Персонализиран…“ към собствен сървър.",
   "sectionSupport": "Подкрепа",
-  "supportEchoesTitle": "Подкрепете Echoes",
+  "supportEchoesTitle": "Подкрепете Echoes Notes",
   "lightningAddressCopied": "⚡ {address} копиран в клипборда",
   "cancelButton": "Отказ",
   "passwordLabel": "Парола",

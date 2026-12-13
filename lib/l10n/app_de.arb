@@ -58,13 +58,28 @@
   "checklistItemHint": "Listeneintrag",
   "addItemButton": "Eintrag hinzufügen",
   "completedItemsSection": "Erledigt ({count})",
-  "@completedItemsSection": { "placeholders": { "count": { "type": "int" } } },
+  "@completedItemsSection": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "duplicateChecklistItemMessage": "Schon auf dieser Liste, erledigt",
   "restoreChecklistItemButton": "Wiederherstellen",
   "noteSyncedMessage": "Notiz synchronisiert",
   "noteSyncedFirstTimeMessage": "Notiz zum ersten Mal synchronisiert",
   "notePartiallySyncedMessage": "Auf {accepted} von {total} Relays synchronisiert",
-  "@notePartiallySyncedMessage": { "placeholders": { "accepted": { "type": "int" }, "total": { "type": "int" } } },
+  "@notePartiallySyncedMessage": {
+    "placeholders": {
+      "accepted": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "checklistProgress": "{done} von {total} erledigt",
   "showCompletedItemsTooltip": "Erledigte Einträge anzeigen",
   "hideCompletedItemsTooltip": "Erledigte Einträge ausblenden",
@@ -159,13 +174,13 @@
   "sectionLanguage": "Sprache",
   "langSystem": "Systemstandard",
   "sectionAccount": "Konto",
-  "accountLocalOnlyMessage": "Echoes wird lokal verwendet — keine Synchronisierung mit Nostr",
+  "accountLocalOnlyMessage": "Echoes Notes wird lokal verwendet — keine Synchronisierung mit Nostr",
   "accountSignInButton": "Anmelden",
   "accountSignedInAs": "Angemeldet als {npub}",
   "accountSignOutButton": "Abmelden",
   "accountSignOutConfirmTitle": "Abmelden?",
   "accountSignOutConfirmBody": "Deine Notizen bleiben auf diesem Gerät. Du kannst dich jederzeit wieder anmelden.",
-  "onboardingWelcomeTitle": "Willkommen bei Echoes",
+  "onboardingWelcomeTitle": "Willkommen bei Echoes Notes",
   "onboardingIntroLocalTitle": "Deine Notizen, immer auf deinem Gerät",
   "onboardingIntroLocalBody": "Jede Notiz wird zuerst lokal gespeichert, sodass die App vollständig offline funktioniert. Nichts verlässt dein Gerät, es sei denn, du entscheidest dich für die Synchronisierung.",
   "onboardingIntroSyncTitle": "Optionale Synchronisierung über Nostr",
@@ -173,12 +188,12 @@
   "onboardingIntroEncryptionTitle": "Immer verschlüsselt",
   "onboardingIntroEncryptionBody": "Mit Nostr synchronisierte Notizen sind Ende-zu-Ende-verschlüsselt, sodass Relay-Betreiber — und alle anderen — ihren Inhalt niemals lesen können.",
   "onboardingIntroAmberTitle": "Anmelden, ohne deinen Schlüssel preiszugeben",
-  "onboardingIntroAmberBody": "Melde dich mit Amber an: Dein privater Schlüssel bleibt in Amber und wird niemals mit Echoes geteilt.",
+  "onboardingIntroAmberBody": "Melde dich mit Amber an: Dein privater Schlüssel bleibt in Amber und wird niemals mit Echoes Notes geteilt.",
   "onboardingIntroSecurityTitle": "Sicherheit von Grund auf",
-  "onboardingIntroSecurityBody": "Dein privater Schlüssel liegt im verschlüsselten Schlüsselspeicher deines Geräts — oder kommt mit Amber überhaupt nie mit Echoes in Berührung. Fotos und Sprachnotizen werden verschlüsselt, bevor sie dein Gerät verlassen. Notizen können mit einem Passwort gesperrt werden, und nichts davon landet jemals in Telefon-Backups.",
+  "onboardingIntroSecurityBody": "Dein privater Schlüssel liegt im verschlüsselten Schlüsselspeicher deines Geräts — oder kommt mit Amber überhaupt nie mit Echoes Notes in Berührung. Fotos und Sprachnotizen werden verschlüsselt, bevor sie dein Gerät verlassen. Notizen können mit einem Passwort gesperrt werden, und nichts davon landet jemals in Telefon-Backups.",
   "onboardingNextButton": "Weiter",
   "onboardingBackButton": "Zurück",
-  "onboardingSkipButton": "Überspringen — Echoes nur lokal nutzen",
+  "onboardingSkipButton": "Überspringen — Echoes Notes nur lokal nutzen",
   "onboardingRelayTitle": "Relays für die Synchronisierung wählen",
   "onboardingRelayBody": "Relays sind der Ort, an dem deine verschlüsselten Notizen bei der Synchronisierung gespeichert werden. Füge eines oder mehrere hinzu — diese beliebten sind ein guter Anfang:",
   "onboardingFinishButton": "Los geht's",
@@ -217,7 +232,7 @@
   "attachmentCustomUrlLabel": "Server-URL",
   "attachmentProviderHint": "Manche öffentlichen Hosts (z. B. Primal, nostr.build) lehnen verschlüsselte Uploads grundsätzlich ab — sie prüfen auf echten Bildinhalt, was verschlüsselte Daten nie sind. Bevorzuge einen Blossom-Host, der beliebige Daten speichert, oder richte „Benutzerdefiniert…“ auf einen selbst gehosteten.",
   "sectionSupport": "Unterstützung",
-  "supportEchoesTitle": "Echoes unterstützen",
+  "supportEchoesTitle": "Echoes Notes unterstützen",
   "lightningAddressCopied": "⚡ {address} in die Zwischenablage kopiert",
   "cancelButton": "Abbrechen",
   "passwordLabel": "Passwort",

@@ -58,13 +58,28 @@
   "checklistItemHint": "Element din listă",
   "addItemButton": "Adaugă element",
   "completedItemsSection": "Finalizate ({count})",
-  "@completedItemsSection": { "placeholders": { "count": { "type": "int" } } },
+  "@completedItemsSection": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "duplicateChecklistItemMessage": "Deja pe listă, finalizat",
   "restoreChecklistItemButton": "Restaurează",
   "noteSyncedMessage": "Notiță sincronizată",
   "noteSyncedFirstTimeMessage": "Notiță sincronizată pentru prima dată",
   "notePartiallySyncedMessage": "Sincronizată pe {accepted} din {total} relee",
-  "@notePartiallySyncedMessage": { "placeholders": { "accepted": { "type": "int" }, "total": { "type": "int" } } },
+  "@notePartiallySyncedMessage": {
+    "placeholders": {
+      "accepted": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "checklistProgress": "{done} din {total} finalizate",
   "showCompletedItemsTooltip": "Arată elementele finalizate",
   "hideCompletedItemsTooltip": "Ascunde elementele finalizate",
@@ -159,13 +174,13 @@
   "sectionLanguage": "Limbă",
   "langSystem": "Implicit sistem",
   "sectionAccount": "Cont",
-  "accountLocalOnlyMessage": "Echoes este folosit local — nesincronizat cu Nostr",
+  "accountLocalOnlyMessage": "Echoes Notes este folosit local — nesincronizat cu Nostr",
   "accountSignInButton": "Conectare",
   "accountSignedInAs": "Conectat ca {npub}",
   "accountSignOutButton": "Deconectare",
   "accountSignOutConfirmTitle": "Te deconectezi?",
   "accountSignOutConfirmBody": "Notițele tale rămân pe acest dispozitiv. Te poți conecta din nou oricând.",
-  "onboardingWelcomeTitle": "Bine ai venit în Echoes",
+  "onboardingWelcomeTitle": "Bine ai venit în Echoes Notes",
   "onboardingIntroLocalTitle": "Notițele tale, mereu pe dispozitivul tău",
   "onboardingIntroLocalBody": "Fiecare notiță este salvată mai întâi local, astfel încât aplicația funcționează complet offline. Nimic nu părăsește dispozitivul tău decât dacă alegi să sincronizezi.",
   "onboardingIntroSyncTitle": "Sincronizare opțională prin Nostr",
@@ -173,12 +188,12 @@
   "onboardingIntroEncryptionTitle": "Întotdeauna criptate",
   "onboardingIntroEncryptionBody": "Notițele sincronizate cu Nostr sunt criptate integral, astfel încât operatorii releelor — și oricine altcineva — nu pot citi niciodată conținutul lor.",
   "onboardingIntroAmberTitle": "Conectează-te fără a-ți expune cheia",
-  "onboardingIntroAmberBody": "Folosește Amber pentru conectare: cheia ta privată rămâne în Amber și nu este niciodată partajată cu Echoes.",
+  "onboardingIntroAmberBody": "Folosește Amber pentru conectare: cheia ta privată rămâne în Amber și nu este niciodată partajată cu Echoes Notes.",
   "onboardingIntroSecurityTitle": "Securitate prin design",
-  "onboardingIntroSecurityBody": "Cheia ta privată se află în depozitul de chei criptat al dispozitivului — sau, cu Amber, nu atinge niciodată Echoes. Fotografiile și notițele vocale sunt criptate înainte de a părăsi dispozitivul. Notițele pot fi blocate cu o parolă, iar nimic din toate acestea nu este inclus vreodată în copiile de rezervă ale telefonului.",
+  "onboardingIntroSecurityBody": "Cheia ta privată se află în depozitul de chei criptat al dispozitivului — sau, cu Amber, nu atinge niciodată Echoes Notes. Fotografiile și notițele vocale sunt criptate înainte de a părăsi dispozitivul. Notițele pot fi blocate cu o parolă, iar nimic din toate acestea nu este inclus vreodată în copiile de rezervă ale telefonului.",
   "onboardingNextButton": "Înainte",
   "onboardingBackButton": "Înapoi",
-  "onboardingSkipButton": "Omite — folosește Echoes doar local",
+  "onboardingSkipButton": "Omite — folosește Echoes Notes doar local",
   "onboardingRelayTitle": "Alege relee pentru sincronizare",
   "onboardingRelayBody": "Releele sunt locul unde sunt stocate notițele tale criptate atunci când sincronizezi. Adaugă unul sau mai multe — acestea populare sunt un bun început:",
   "onboardingFinishButton": "Începe",
@@ -217,7 +232,7 @@
   "attachmentCustomUrlLabel": "URL server",
   "attachmentProviderHint": "Unele servere publice (de ex. Primal, nostr.build) resping încărcările criptate — verifică conținut real de imagine, ceea ce datele criptate nu sunt niciodată. Preferă un server Blossom care stochează date opace, sau indică Personalizat… către unul auto-găzduit.",
   "sectionSupport": "Susținere",
-  "supportEchoesTitle": "Susține Echoes",
+  "supportEchoesTitle": "Susține Echoes Notes",
   "lightningAddressCopied": "⚡ {address} copiat în clipboard",
   "cancelButton": "Anulează",
   "passwordLabel": "Parolă",

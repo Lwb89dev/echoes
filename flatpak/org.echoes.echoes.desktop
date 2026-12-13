@@ -1,6 +1,6 @@
 [Desktop Entry]
 Type=Application
-Name=Echoes
+Name=Echoes Notes
 GenericName=Notes
 Comment=Offline-first, end-to-end encrypted notes synced over Nostr
 Exec=echoes

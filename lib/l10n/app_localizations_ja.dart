@@ -429,7 +429,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get sectionAccount => 'アカウント';
 
   @override
-  String get accountLocalOnlyMessage => 'Echoesをローカルで使用中 — Nostrとは同期していません';
+  String get accountLocalOnlyMessage => 'Echoes Notesをローカルで使用中 — Nostrとは同期していません';
 
   @override
   String get accountSignInButton => 'サインイン';
@@ -449,7 +449,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get accountSignOutConfirmBody => 'メモはこの端末に残ります。いつでも再度サインインできます。';
 
   @override
-  String get onboardingWelcomeTitle => 'Echoesへようこそ';
+  String get onboardingWelcomeTitle => 'Echoes Notesへようこそ';
 
   @override
   String get onboardingIntroLocalTitle => 'あなたのメモは、常に端末上に';
@@ -476,14 +476,15 @@ class AppLocalizationsJa extends AppLocalizations {
   String get onboardingIntroAmberTitle => '鍵を公開せずにサインイン';
 
   @override
-  String get onboardingIntroAmberBody => 'Amberを使ってサインインすれば、秘密鍵はAmber内に保持され、Echoesと共有されることはありません。';
+  String get onboardingIntroAmberBody =>
+      'Amberを使ってサインインすれば、秘密鍵はAmber内に保持され、Echoes Notesと共有されることはありません。';
 
   @override
   String get onboardingIntroSecurityTitle => '設計段階からのセキュリティ';
 
   @override
   String get onboardingIntroSecurityBody =>
-      '秘密鍵はデバイスの暗号化されたキーストアに保存されます — Amberを使用する場合はEchoesに一切触れません。写真と音声メモはデバイスを離れる前に暗号化されます。メモはパスワードでロックでき、これらは電話のバックアップに含まれることは決してありません。';
+      '秘密鍵はデバイスの暗号化されたキーストアに保存されます — Amberを使用する場合はEchoes Notesに一切触れません。写真と音声メモはデバイスを離れる前に暗号化されます。メモはパスワードでロックでき、これらは電話のバックアップに含まれることは決してありません。';
 
   @override
   String get onboardingNextButton => '次へ';
@@ -492,7 +493,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get onboardingBackButton => '戻る';
 
   @override
-  String get onboardingSkipButton => 'スキップ — Echoesをローカルのみで使用';
+  String get onboardingSkipButton => 'スキップ — Echoes Notesをローカルのみで使用';
 
   @override
   String get onboardingRelayTitle => '同期用のリレーを選択';
@@ -630,7 +631,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get sectionSupport => 'サポート';
 
   @override
-  String get supportEchoesTitle => 'Echoesを応援する';
+  String get supportEchoesTitle => 'Echoes Notesを応援する';
 
   @override
   String lightningAddressCopied(String address) {

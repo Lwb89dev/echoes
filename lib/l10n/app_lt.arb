@@ -58,13 +58,28 @@
   "checklistItemHint": "Sąrašo elementas",
   "addItemButton": "Pridėti elementą",
   "completedItemsSection": "Atlikta ({count})",
-  "@completedItemsSection": { "placeholders": { "count": { "type": "int" } } },
+  "@completedItemsSection": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "duplicateChecklistItemMessage": "Jau šiame sąraše, atlikta",
   "restoreChecklistItemButton": "Atkurti",
   "noteSyncedMessage": "Užrašas sinchronizuotas",
   "noteSyncedFirstTimeMessage": "Užrašas sinchronizuotas pirmą kartą",
   "notePartiallySyncedMessage": "Sinchronizuota su {accepted} iš {total} relių",
-  "@notePartiallySyncedMessage": { "placeholders": { "accepted": { "type": "int" }, "total": { "type": "int" } } },
+  "@notePartiallySyncedMessage": {
+    "placeholders": {
+      "accepted": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "checklistProgress": "Atlikta {done} iš {total}",
   "showCompletedItemsTooltip": "Rodyti atliktus punktus",
   "hideCompletedItemsTooltip": "Slėpti atliktus punktus",
@@ -159,13 +174,13 @@
   "sectionLanguage": "Kalba",
   "langSystem": "Sistemos numatytoji",
   "sectionAccount": "Paskyra",
-  "accountLocalOnlyMessage": "„Echoes“ naudojama vietoje — nesinchronizuojama su Nostr",
+  "accountLocalOnlyMessage": "„Echoes Notes“ naudojama vietoje — nesinchronizuojama su Nostr",
   "accountSignInButton": "Prisijungti",
   "accountSignedInAs": "Prisijungę kaip {npub}",
   "accountSignOutButton": "Atsijungti",
   "accountSignOutConfirmTitle": "Atsijungti?",
   "accountSignOutConfirmBody": "Jūsų užrašai lieka šiame įrenginyje. Bet kada galite prisijungti iš naujo.",
-  "onboardingWelcomeTitle": "Sveiki atvykę į „Echoes“",
+  "onboardingWelcomeTitle": "Sveiki atvykę į „Echoes Notes“",
   "onboardingIntroLocalTitle": "Jūsų užrašai visada jūsų įrenginyje",
   "onboardingIntroLocalBody": "Kiekvienas užrašas pirmiausia išsaugomas vietoje, todėl programėlė veikia visiškai neprisijungus. Niekas nepalieka jūsų įrenginio, nebent pasirinksite sinchronizuoti.",
   "onboardingIntroSyncTitle": "Neprivaloma sinchronizacija per Nostr",
@@ -173,12 +188,12 @@
   "onboardingIntroEncryptionTitle": "Visada šifruota",
   "onboardingIntroEncryptionBody": "Su Nostr sinchronizuoti užrašai yra šifruojami ištisai, todėl relių operatoriai — ir visi kiti — niekada negali perskaityti jų turinio.",
   "onboardingIntroAmberTitle": "Prisijunkite neatskleisdami savo rakto",
-  "onboardingIntroAmberBody": "Prisijungimui naudokite Amber: jūsų privatus raktas lieka Amber programėlėje ir niekada nėra bendrinamas su „Echoes“.",
+  "onboardingIntroAmberBody": "Prisijungimui naudokite Amber: jūsų privatus raktas lieka Amber programėlėje ir niekada nėra bendrinamas su „Echoes Notes“.",
   "onboardingIntroSecurityTitle": "Sauga nuo pat pradžių",
-  "onboardingIntroSecurityBody": "Jūsų privatusis raktas saugomas įrenginio šifruotoje raktų saugykloje — arba, naudojant „Amber“, apskritai nepasiekia „Echoes“. Nuotraukos ir balso užrašai šifruojami prieš jiems paliekant įrenginį. Užrašus galima užrakinti slaptažodžiu, ir niekas iš to niekada nepatenka į telefono atsargines kopijas.",
+  "onboardingIntroSecurityBody": "Jūsų privatusis raktas saugomas įrenginio šifruotoje raktų saugykloje — arba, naudojant „Amber“, apskritai nepasiekia „Echoes Notes“. Nuotraukos ir balso užrašai šifruojami prieš jiems paliekant įrenginį. Užrašus galima užrakinti slaptažodžiu, ir niekas iš to niekada nepatenka į telefono atsargines kopijas.",
   "onboardingNextButton": "Toliau",
   "onboardingBackButton": "Atgal",
-  "onboardingSkipButton": "Praleisti — naudoti „Echoes“ tik vietoje",
+  "onboardingSkipButton": "Praleisti — naudoti „Echoes Notes“ tik vietoje",
   "onboardingRelayTitle": "Pasirinkite sinchronizavimo reles",
   "onboardingRelayBody": "Relėse saugomi jūsų šifruoti užrašai sinchronizavimo metu. Pridėkite vieną ar daugiau — šios populiarios yra geras pradžios taškas:",
   "onboardingFinishButton": "Pradėti",
@@ -217,7 +232,7 @@
   "attachmentCustomUrlLabel": "Serverio URL",
   "attachmentProviderHint": "Kai kurie vieši serveriai (pvz., Primal, nostr.build) atmeta šifruotus įkėlimus — jie tikrina tikrą vaizdo turinį, kuo šifruoti duomenys niekada nebūna. Rinkitės Blossom serverį, saugantį neskaidrius duomenis, arba nukreipkite „Pasirinktinis…“ į savo serverį.",
   "sectionSupport": "Parama",
-  "supportEchoesTitle": "Paremkite Echoes",
+  "supportEchoesTitle": "Paremkite Echoes Notes",
   "lightningAddressCopied": "⚡ {address} nukopijuotas į iškarpinę",
   "cancelButton": "Atšaukti",
   "passwordLabel": "Slaptažodis",

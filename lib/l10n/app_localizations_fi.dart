@@ -434,7 +434,7 @@ class AppLocalizationsFi extends AppLocalizations {
 
   @override
   String get accountLocalOnlyMessage =>
-      'Echoesia käytetään paikallisesti — ei synkronoida Nostriin';
+      'Echoes Notesia käytetään paikallisesti — ei synkronoida Nostriin';
 
   @override
   String get accountSignInButton => 'Kirjaudu sisään';
@@ -455,7 +455,7 @@ class AppLocalizationsFi extends AppLocalizations {
       'Muistiinpanosi säilyvät tässä laitteessa. Voit kirjautua sisään uudelleen milloin tahansa.';
 
   @override
-  String get onboardingWelcomeTitle => 'Tervetuloa Echoesiin';
+  String get onboardingWelcomeTitle => 'Tervetuloa Echoes Notesiin';
 
   @override
   String get onboardingIntroLocalTitle => 'Muistiinpanosi ovat aina laitteellasi';
@@ -483,14 +483,14 @@ class AppLocalizationsFi extends AppLocalizations {
 
   @override
   String get onboardingIntroAmberBody =>
-      'Käytä Amberia kirjautumiseen: yksityinen avaimesi pysyy Amberissa eikä sitä koskaan jaeta Echoesin kanssa.';
+      'Käytä Amberia kirjautumiseen: yksityinen avaimesi pysyy Amberissa eikä sitä koskaan jaeta Echoes Notesin kanssa.';
 
   @override
   String get onboardingIntroSecurityTitle => 'Turvallisuus alusta asti';
 
   @override
   String get onboardingIntroSecurityBody =>
-      'Yksityinen avaimesi säilyy laitteesi salatussa avainsäilössä — tai Amberin kanssa se ei koskaan kosketa Echoesia lainkaan. Kuvat ja äänimuistiinpanot salataan ennen kuin ne poistuvat laitteestasi. Muistiinpanot voi lukita salasanalla, eikä mikään näistä koskaan sisälly puhelimen varmuuskopioihin.';
+      'Yksityinen avaimesi säilyy laitteesi salatussa avainsäilössä — tai Amberin kanssa se ei koskaan kosketa Echoes Notesia lainkaan. Kuvat ja äänimuistiinpanot salataan ennen kuin ne poistuvat laitteestasi. Muistiinpanot voi lukita salasanalla, eikä mikään näistä koskaan sisälly puhelimen varmuuskopioihin.';
 
   @override
   String get onboardingNextButton => 'Seuraava';
@@ -499,7 +499,7 @@ class AppLocalizationsFi extends AppLocalizations {
   String get onboardingBackButton => 'Takaisin';
 
   @override
-  String get onboardingSkipButton => 'Ohita — käytä Echoesia vain paikallisesti';
+  String get onboardingSkipButton => 'Ohita — käytä Echoes Notesia vain paikallisesti';
 
   @override
   String get onboardingRelayTitle => 'Valitse relet synkronointiin';
@@ -639,7 +639,7 @@ class AppLocalizationsFi extends AppLocalizations {
   String get sectionSupport => 'Tuki';
 
   @override
-  String get supportEchoesTitle => 'Tue Echoesia';
+  String get supportEchoesTitle => 'Tue Echoes Notesia';
 
   @override
   String lightningAddressCopied(String address) {

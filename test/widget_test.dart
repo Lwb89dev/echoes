@@ -19,7 +19,7 @@ void main() {
     await tester.pumpWidget(const ProviderScope(child: EchoesApp()));
     await tester.pumpAndSettle();
 
-    expect(find.text('Welcome to Echoes'), findsOneWidget);
+    expect(find.text('Welcome to Echoes Notes'), findsOneWidget);
     expect(find.text('Next'), findsOneWidget);
   });
 }

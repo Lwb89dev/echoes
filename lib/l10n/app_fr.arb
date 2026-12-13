@@ -58,13 +58,28 @@
   "checklistItemHint": "Élément de la liste",
   "addItemButton": "Ajouter un élément",
   "completedItemsSection": "Terminés ({count})",
-  "@completedItemsSection": { "placeholders": { "count": { "type": "int" } } },
+  "@completedItemsSection": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "duplicateChecklistItemMessage": "Déjà dans cette liste, terminé",
   "restoreChecklistItemButton": "Restaurer",
   "noteSyncedMessage": "Note synchronisée",
   "noteSyncedFirstTimeMessage": "Note synchronisée pour la première fois",
   "notePartiallySyncedMessage": "Synchronisée sur {accepted} relais sur {total}",
-  "@notePartiallySyncedMessage": { "placeholders": { "accepted": { "type": "int" }, "total": { "type": "int" } } },
+  "@notePartiallySyncedMessage": {
+    "placeholders": {
+      "accepted": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "checklistProgress": "{done} sur {total} terminés",
   "showCompletedItemsTooltip": "Afficher les éléments terminés",
   "hideCompletedItemsTooltip": "Masquer les éléments terminés",
@@ -159,13 +174,13 @@
   "sectionLanguage": "Langue",
   "langSystem": "Langue du système",
   "sectionAccount": "Compte",
-  "accountLocalOnlyMessage": "Utilisation d'Echoes en local — non synchronisé avec Nostr",
+  "accountLocalOnlyMessage": "Utilisation d'Echoes Notes en local — non synchronisé avec Nostr",
   "accountSignInButton": "Se connecter",
   "accountSignedInAs": "Connecté en tant que {npub}",
   "accountSignOutButton": "Se déconnecter",
   "accountSignOutConfirmTitle": "Se déconnecter ?",
   "accountSignOutConfirmBody": "Vos notes restent sur cet appareil. Vous pouvez vous reconnecter à tout moment.",
-  "onboardingWelcomeTitle": "Bienvenue sur Echoes",
+  "onboardingWelcomeTitle": "Bienvenue sur Echoes Notes",
   "onboardingIntroLocalTitle": "Vos notes, toujours sur votre appareil",
   "onboardingIntroLocalBody": "Chaque note est d'abord enregistrée localement, l'application fonctionne donc entièrement hors ligne. Rien ne quitte votre appareil, sauf si vous choisissez de synchroniser.",
   "onboardingIntroSyncTitle": "Synchronisation facultative via Nostr",
@@ -173,12 +188,12 @@
   "onboardingIntroEncryptionTitle": "Toujours chiffrées",
   "onboardingIntroEncryptionBody": "Les notes synchronisées vers Nostr sont chiffrées de bout en bout : les opérateurs de relais — et tous les autres — ne peuvent jamais lire leur contenu.",
   "onboardingIntroAmberTitle": "Connectez-vous sans exposer votre clé",
-  "onboardingIntroAmberBody": "Utilisez Amber pour vous connecter : votre clé privée reste dans Amber et n'est jamais partagée avec Echoes.",
+  "onboardingIntroAmberBody": "Utilisez Amber pour vous connecter : votre clé privée reste dans Amber et n'est jamais partagée avec Echoes Notes.",
   "onboardingIntroSecurityTitle": "Sécurité par conception",
-  "onboardingIntroSecurityBody": "Votre clé privée réside dans le trousseau chiffré de votre appareil — ou, avec Amber, ne touche jamais Echoes. Les photos et notes vocales sont chiffrées avant de quitter votre appareil. Les notes peuvent être verrouillées par un mot de passe, et rien de tout cela n'est jamais inclus dans les sauvegardes du téléphone.",
+  "onboardingIntroSecurityBody": "Votre clé privée réside dans le trousseau chiffré de votre appareil — ou, avec Amber, ne touche jamais Echoes Notes. Les photos et notes vocales sont chiffrées avant de quitter votre appareil. Les notes peuvent être verrouillées par un mot de passe, et rien de tout cela n'est jamais inclus dans les sauvegardes du téléphone.",
   "onboardingNextButton": "Suivant",
   "onboardingBackButton": "Retour",
-  "onboardingSkipButton": "Ignorer — utiliser Echoes en local uniquement",
+  "onboardingSkipButton": "Ignorer — utiliser Echoes Notes en local uniquement",
   "onboardingRelayTitle": "Choisissez des relais pour la synchronisation",
   "onboardingRelayBody": "Les relais sont l'endroit où vos notes chiffrées sont stockées lors de la synchronisation. Ajoutez-en un ou plusieurs — ceux-ci, très utilisés, sont un bon début :",
   "onboardingFinishButton": "Commencer",
@@ -217,7 +232,7 @@
   "attachmentCustomUrlLabel": "URL du serveur",
   "attachmentProviderHint": "Certains hébergeurs publics (p. ex. Primal, nostr.build) rejettent d'emblée les envois chiffrés — ils vérifient un vrai contenu d'image, ce que des données chiffrées ne sont jamais. Préférez un hébergeur Blossom stockant des données opaques, ou pointez Personnalisé… vers un serveur auto-hébergé.",
   "sectionSupport": "Soutien",
-  "supportEchoesTitle": "Soutenir Echoes",
+  "supportEchoesTitle": "Soutenir Echoes Notes",
   "lightningAddressCopied": "⚡ {address} copiée dans le presse-papiers",
   "cancelButton": "Annuler",
   "passwordLabel": "Mot de passe",

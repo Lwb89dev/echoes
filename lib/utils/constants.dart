@@ -2,7 +2,7 @@
 class AppConstants {
   AppConstants._();
 
-  static const String appName = 'Echoes';
+  static const String appName = 'Echoes Notes';
 
   /// Nostr kind used for encrypted notes. 30078 = "Application-specific
   /// Data" (parameterized replaceable event, NIP-78) — lets us update the

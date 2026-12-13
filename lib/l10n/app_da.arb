@@ -58,13 +58,28 @@
   "checklistItemHint": "Punkt på tjekliste",
   "addItemButton": "Tilføj punkt",
   "completedItemsSection": "Fuldførte ({count})",
-  "@completedItemsSection": { "placeholders": { "count": { "type": "int" } } },
+  "@completedItemsSection": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "duplicateChecklistItemMessage": "Allerede på listen, fuldført",
   "restoreChecklistItemButton": "Gendan",
   "noteSyncedMessage": "Note synkroniseret",
   "noteSyncedFirstTimeMessage": "Note synkroniseret for første gang",
   "notePartiallySyncedMessage": "Synkroniseret til {accepted} af {total} relæer",
-  "@notePartiallySyncedMessage": { "placeholders": { "accepted": { "type": "int" }, "total": { "type": "int" } } },
+  "@notePartiallySyncedMessage": {
+    "placeholders": {
+      "accepted": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "checklistProgress": "{done} af {total} fuldført",
   "showCompletedItemsTooltip": "Vis fuldførte punkter",
   "hideCompletedItemsTooltip": "Skjul fuldførte punkter",
@@ -159,13 +174,13 @@
   "sectionLanguage": "Sprog",
   "langSystem": "Systemstandard",
   "sectionAccount": "Konto",
-  "accountLocalOnlyMessage": "Bruger Echoes lokalt — synkroniseres ikke med Nostr",
+  "accountLocalOnlyMessage": "Bruger Echoes Notes lokalt — synkroniseres ikke med Nostr",
   "accountSignInButton": "Log ind",
   "accountSignedInAs": "Logget ind som {npub}",
   "accountSignOutButton": "Log ud",
   "accountSignOutConfirmTitle": "Log ud?",
   "accountSignOutConfirmBody": "Dine noter forbliver på denne enhed. Du kan altid logge ind igen.",
-  "onboardingWelcomeTitle": "Velkommen til Echoes",
+  "onboardingWelcomeTitle": "Velkommen til Echoes Notes",
   "onboardingIntroLocalTitle": "Dine noter, altid på din enhed",
   "onboardingIntroLocalBody": "Hver note gemmes først lokalt, så appen fungerer helt offline. Intet forlader din enhed, medmindre du vælger at synkronisere det.",
   "onboardingIntroSyncTitle": "Valgfri synkronisering via Nostr",
@@ -173,12 +188,12 @@
   "onboardingIntroEncryptionTitle": "Altid krypteret",
   "onboardingIntroEncryptionBody": "Noter, der synkroniseres til Nostr, er end-to-end-krypterede, så relæoperatører — og alle andre — aldrig kan læse deres indhold.",
   "onboardingIntroAmberTitle": "Log ind uden at afsløre din nøgle",
-  "onboardingIntroAmberBody": "Brug Amber til at logge ind: din private nøgle forbliver i Amber og deles aldrig med Echoes.",
+  "onboardingIntroAmberBody": "Brug Amber til at logge ind: din private nøgle forbliver i Amber og deles aldrig med Echoes Notes.",
   "onboardingIntroSecurityTitle": "Sikkerhed fra bunden",
-  "onboardingIntroSecurityBody": "Din private nøgle ligger i enhedens krypterede nøglelager — eller rører, med Amber, aldrig Echoes overhovedet. Billeder og talenoter krypteres, før de nogensinde forlader din enhed. Noter kan låses med en adgangskode, og intet af det indgår nogensinde i telefonbackups.",
+  "onboardingIntroSecurityBody": "Din private nøgle ligger i enhedens krypterede nøglelager — eller rører, med Amber, aldrig Echoes Notes overhovedet. Billeder og talenoter krypteres, før de nogensinde forlader din enhed. Noter kan låses med en adgangskode, og intet af det indgår nogensinde i telefonbackups.",
   "onboardingNextButton": "Næste",
   "onboardingBackButton": "Tilbage",
-  "onboardingSkipButton": "Spring over — brug kun Echoes lokalt",
+  "onboardingSkipButton": "Spring over — brug kun Echoes Notes lokalt",
   "onboardingRelayTitle": "Vælg relæer til synkronisering",
   "onboardingRelayBody": "Relæer er der, hvor dine krypterede noter gemmes, når du synkroniserer. Tilføj et eller flere — disse populære er en god start:",
   "onboardingFinishButton": "Kom i gang",
@@ -217,7 +232,7 @@
   "attachmentCustomUrlLabel": "Server-URL",
   "attachmentProviderHint": "Nogle offentlige værter (f.eks. Primal, nostr.build) afviser krypterede uploads — de validerer ægte billedindhold, hvilket krypterede data aldrig er. Foretræk en Blossom-vært, der gemmer rå data, eller peg Tilpasset… på en selvhostet.",
   "sectionSupport": "Støtte",
-  "supportEchoesTitle": "Støt Echoes",
+  "supportEchoesTitle": "Støt Echoes Notes",
   "lightningAddressCopied": "⚡ {address} kopieret til udklipsholderen",
   "cancelButton": "Annullér",
   "passwordLabel": "Adgangskode",

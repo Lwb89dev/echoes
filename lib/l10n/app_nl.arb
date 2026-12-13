@@ -58,13 +58,28 @@
   "checklistItemHint": "Checklistitem",
   "addItemButton": "Item toevoegen",
   "completedItemsSection": "Voltooid ({count})",
-  "@completedItemsSection": { "placeholders": { "count": { "type": "int" } } },
+  "@completedItemsSection": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "duplicateChecklistItemMessage": "Staat al op deze lijst, voltooid",
   "restoreChecklistItemButton": "Herstellen",
   "noteSyncedMessage": "Notitie gesynchroniseerd",
   "noteSyncedFirstTimeMessage": "Notitie voor het eerst gesynchroniseerd",
   "notePartiallySyncedMessage": "Gesynchroniseerd naar {accepted} van {total} relays",
-  "@notePartiallySyncedMessage": { "placeholders": { "accepted": { "type": "int" }, "total": { "type": "int" } } },
+  "@notePartiallySyncedMessage": {
+    "placeholders": {
+      "accepted": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "checklistProgress": "{done} van {total} voltooid",
   "showCompletedItemsTooltip": "Voltooide items tonen",
   "hideCompletedItemsTooltip": "Voltooide items verbergen",
@@ -159,13 +174,13 @@
   "sectionLanguage": "Taal",
   "langSystem": "Systeemstandaard",
   "sectionAccount": "Account",
-  "accountLocalOnlyMessage": "Echoes wordt lokaal gebruikt — niet gesynchroniseerd met Nostr",
+  "accountLocalOnlyMessage": "Echoes Notes wordt lokaal gebruikt — niet gesynchroniseerd met Nostr",
   "accountSignInButton": "Inloggen",
   "accountSignedInAs": "Ingelogd als {npub}",
   "accountSignOutButton": "Uitloggen",
   "accountSignOutConfirmTitle": "Uitloggen?",
   "accountSignOutConfirmBody": "Je notities blijven op dit apparaat staan. Je kunt altijd opnieuw inloggen.",
-  "onboardingWelcomeTitle": "Welkom bij Echoes",
+  "onboardingWelcomeTitle": "Welkom bij Echoes Notes",
   "onboardingIntroLocalTitle": "Je notities, altijd op je apparaat",
   "onboardingIntroLocalBody": "Elke notitie wordt eerst lokaal opgeslagen, zodat de app volledig offline werkt. Er verlaat niets je apparaat, tenzij je ervoor kiest om te synchroniseren.",
   "onboardingIntroSyncTitle": "Optionele synchronisatie via Nostr",
@@ -173,12 +188,12 @@
   "onboardingIntroEncryptionTitle": "Altijd versleuteld",
   "onboardingIntroEncryptionBody": "Notities die naar Nostr worden gesynchroniseerd zijn end-to-end versleuteld, zodat relay-beheerders — en verder niemand — de inhoud ooit kunnen lezen.",
   "onboardingIntroAmberTitle": "Inloggen zonder je sleutel bloot te geven",
-  "onboardingIntroAmberBody": "Gebruik Amber om in te loggen: je privésleutel blijft in Amber en wordt nooit met Echoes gedeeld.",
+  "onboardingIntroAmberBody": "Gebruik Amber om in te loggen: je privésleutel blijft in Amber en wordt nooit met Echoes Notes gedeeld.",
   "onboardingIntroSecurityTitle": "Beveiliging vanaf het ontwerp",
-  "onboardingIntroSecurityBody": "Je privésleutel bevindt zich in de versleutelde keystore van je apparaat — of komt met Amber helemaal nooit in aanraking met Echoes. Foto's en spraakmemo's worden versleuteld voordat ze je apparaat verlaten. Notities kunnen worden vergrendeld met een wachtwoord, en niets hiervan wordt ooit opgenomen in telefoonback-ups.",
+  "onboardingIntroSecurityBody": "Je privésleutel bevindt zich in de versleutelde keystore van je apparaat — of komt met Amber helemaal nooit in aanraking met Echoes Notes. Foto's en spraakmemo's worden versleuteld voordat ze je apparaat verlaten. Notities kunnen worden vergrendeld met een wachtwoord, en niets hiervan wordt ooit opgenomen in telefoonback-ups.",
   "onboardingNextButton": "Volgende",
   "onboardingBackButton": "Terug",
-  "onboardingSkipButton": "Overslaan — Echoes alleen lokaal gebruiken",
+  "onboardingSkipButton": "Overslaan — Echoes Notes alleen lokaal gebruiken",
   "onboardingRelayTitle": "Kies relays om te synchroniseren",
   "onboardingRelayBody": "Relays zijn waar je versleutelde notities worden opgeslagen bij synchronisatie. Voeg er een of meer toe — deze populaire zijn een goed begin:",
   "onboardingFinishButton": "Aan de slag",
@@ -217,7 +232,7 @@
   "attachmentCustomUrlLabel": "Server-URL",
   "attachmentProviderHint": "Sommige publieke hosts (bijv. Primal, nostr.build) weigeren versleutelde uploads — ze controleren op echte afbeeldingsinhoud, wat versleutelde data nooit is. Kies liever een Blossom-host die ruwe data opslaat, of wijs Aangepast… naar een zelfgehoste.",
   "sectionSupport": "Ondersteuning",
-  "supportEchoesTitle": "Steun Echoes",
+  "supportEchoesTitle": "Steun Echoes Notes",
   "lightningAddressCopied": "⚡ {address} gekopieerd naar klembord",
   "cancelButton": "Annuleren",
   "passwordLabel": "Wachtwoord",

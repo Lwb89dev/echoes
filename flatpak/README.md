@@ -1,4 +1,4 @@
-# Packaging Echoes as a Flatpak
+# Packaging Echoes Notes as a Flatpak
 
 This packages the *already-built* Linux release bundle rather than compiling
 Flutter/Dart inside the Flatpak sandbox — simpler and avoids needing network

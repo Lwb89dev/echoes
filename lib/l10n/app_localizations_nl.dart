@@ -436,7 +436,7 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get accountLocalOnlyMessage =>
-      'Echoes wordt lokaal gebruikt — niet gesynchroniseerd met Nostr';
+      'Echoes Notes wordt lokaal gebruikt — niet gesynchroniseerd met Nostr';
 
   @override
   String get accountSignInButton => 'Inloggen';
@@ -457,7 +457,7 @@ class AppLocalizationsNl extends AppLocalizations {
       'Je notities blijven op dit apparaat staan. Je kunt altijd opnieuw inloggen.';
 
   @override
-  String get onboardingWelcomeTitle => 'Welkom bij Echoes';
+  String get onboardingWelcomeTitle => 'Welkom bij Echoes Notes';
 
   @override
   String get onboardingIntroLocalTitle => 'Je notities, altijd op je apparaat';
@@ -485,14 +485,14 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get onboardingIntroAmberBody =>
-      'Gebruik Amber om in te loggen: je privésleutel blijft in Amber en wordt nooit met Echoes gedeeld.';
+      'Gebruik Amber om in te loggen: je privésleutel blijft in Amber en wordt nooit met Echoes Notes gedeeld.';
 
   @override
   String get onboardingIntroSecurityTitle => 'Beveiliging vanaf het ontwerp';
 
   @override
   String get onboardingIntroSecurityBody =>
-      'Je privésleutel bevindt zich in de versleutelde keystore van je apparaat — of komt met Amber helemaal nooit in aanraking met Echoes. Foto\'s en spraakmemo\'s worden versleuteld voordat ze je apparaat verlaten. Notities kunnen worden vergrendeld met een wachtwoord, en niets hiervan wordt ooit opgenomen in telefoonback-ups.';
+      'Je privésleutel bevindt zich in de versleutelde keystore van je apparaat — of komt met Amber helemaal nooit in aanraking met Echoes Notes. Foto\'s en spraakmemo\'s worden versleuteld voordat ze je apparaat verlaten. Notities kunnen worden vergrendeld met een wachtwoord, en niets hiervan wordt ooit opgenomen in telefoonback-ups.';
 
   @override
   String get onboardingNextButton => 'Volgende';
@@ -501,7 +501,7 @@ class AppLocalizationsNl extends AppLocalizations {
   String get onboardingBackButton => 'Terug';
 
   @override
-  String get onboardingSkipButton => 'Overslaan — Echoes alleen lokaal gebruiken';
+  String get onboardingSkipButton => 'Overslaan — Echoes Notes alleen lokaal gebruiken';
 
   @override
   String get onboardingRelayTitle => 'Kies relays om te synchroniseren';
@@ -641,7 +641,7 @@ class AppLocalizationsNl extends AppLocalizations {
   String get sectionSupport => 'Ondersteuning';
 
   @override
-  String get supportEchoesTitle => 'Steun Echoes';
+  String get supportEchoesTitle => 'Steun Echoes Notes';
 
   @override
   String lightningAddressCopied(String address) {

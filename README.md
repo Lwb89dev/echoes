@@ -1,12 +1,20 @@
 <p align="center">
-  <img src="assets/icon/icon.png" alt="Echoes app icon" width="120" height="120">
+  <img src="assets/icon/icon.png" alt="Echoes Notes app icon" width="120" height="120">
 </p>
 
-# Echoes
+# Echoes Notes
 
 **Offline-first, end-to-end encrypted notes — synced privately over [Nostr](https://nostr.com), on your terms.**
 
-Echoes is a Flutter notes app for Android and Linux/Windows desktop that treats the network as optional. Every note, checklist, image, and voice memo is saved locally first and stays fully usable with no connection at all. Nothing is ever published without an explicit opt-in: a note only starts syncing after you sync it once yourself — from then on, *that* note's updates ride the background sync (on launch, periodically, and on reconnect), while everything else stays local-only. Everything that leaves the device is encrypted before it goes: note content is NIP-44 self-encrypted, and image/voice attachments are AES-256-GCM encrypted client-side before upload, so relay operators and file hosts only ever see opaque ciphertext.
+Echoes Notes (formerly *Echoes*) is part of the **Echoes** productivity suite — alongside **[Echoes Calendar](https://github.com/Lwb89dev/astraea)** and **[Echoes Tasks](https://github.com/Lwb89dev/kairos)** — built for Android and Linux/Windows desktop with the same offline-first, Nostr-native philosophy. Every note, checklist, image, and voice memo is saved locally first and stays fully usable with no connection at all. Nothing is ever published without an explicit opt-in: a note only starts syncing after you sync it once yourself — from then on, *that* note's updates ride the background sync (on launch, periodically, and on reconnect), while everything else stays local-only. Everything that leaves the device is encrypted before it goes: note content is NIP-44 self-encrypted, and image/voice attachments are AES-256-GCM encrypted client-side before upload, so relay operators and file hosts only ever see opaque ciphertext.
+
+## The Echoes Suite
+
+| App | Role | Repository |
+| --- | --- | --- |
+| **Echoes Notes** | Encrypted notes, checklists, diary & voice memos | [`Lwb89dev/echoes`](https://github.com/Lwb89dev/echoes) |
+| **Echoes Calendar** | Offline-first private calendar & event invites | [`Lwb89dev/astraea`](https://github.com/Lwb89dev/astraea) |
+| **Echoes Tasks** | Focused task manager with calendar integration | [`Lwb89dev/kairos`](https://github.com/Lwb89dev/kairos) |
 
 ## Features
 
@@ -16,7 +24,7 @@ Echoes is a Flutter notes app for Android and Linux/Windows desktop that treats 
 - **Encrypted attachments** — images and voice notes are AES-256-GCM encrypted on-device, then uploaded to a [Blossom](https://github.com/hzrd149/blossom) or [NIP-96](https://github.com/nostr-protocol/nips/blob/master/96.md) file host. The host never sees the plaintext, filename, or media type in the clear.
 - **Diary mode** — journal-style entries tagged with a date (defaults to today, freely backdated/postdated), shown as a day-grouped timeline separate from regular notes.
 - **Optional at-rest encryption** — password-protect the local note database (PBKDF2 + AES-256-GCM); the password is never stored.
-- **Flexible sign-in** — import a private key directly, delegate to [Amber](https://github.com/greenart7c3/Amber) (NIP-55 external signer, Android), or connect a **NIP-46 remote signer** ("bunker", every platform) so the private key stays in the signer and never reaches Echoes.
+- **Flexible sign-in** — import a private key directly, delegate to [Amber](https://github.com/greenart7c3/Amber) (NIP-55 external signer, Android), or connect a **NIP-46 remote signer** ("bunker", every platform) so the private key stays in the signer and never reaches Echoes Notes.
 - **Bring your own infrastructure** — any relay (including a self-hosted one over `ws://` on a local network or [Tailscale](https://tailscale.com)) and any Blossom/NIP-96 host; built-in defaults were chosen specifically for not rejecting encrypted uploads. Adding a relay auto-republishes your already-synced notes to it.
 - **Backup by relay, not by cloud** — export/import notes as a (optionally password-encrypted) JSON file, or republish everything to a newly added relay to backfill it.
 - **Checklists, voice notes, inline images** — with a lightweight markdown formatting toolbar (bold/italic/heading/list/link) and a read-view/edit-view split, so opening a note shows a clean rendered view first.
@@ -50,7 +58,7 @@ flutter run        # add -d linux to run the desktop build
 
 ### Packaging
 
-- **Android**: `flutter build apk --release` produces per-ABI APKs under `build/app/outputs/flutter-apk/`. Release signing is read from `android/key.properties` (never committed).
+- **Android**: `flutter build apk --release` produces a universal APK under `build/app/outputs/flutter-apk/app-release.apk` (do not pass `--split-per-abi`; see the `versionCode` note in `pubspec.yaml`). Release signing is read from `android/key.properties` (never committed).
 - **Debian/Ubuntu**: `./packaging/deb/build-deb.sh` builds a single `.deb` of the Linux desktop app into `dist/`.
 - **Flatpak**: a manifest for `org.echoes.echoes` lives under `flatpak/`.
 
@@ -76,4 +84,4 @@ lib/
 
 ## License
 
-Echoes is licensed under the [GNU General Public License v3.0](LICENSE) (GPL-3.0-or-later).
+Echoes Notes is licensed under the [GNU General Public License v3.0](LICENSE) (GPL-3.0-or-later).

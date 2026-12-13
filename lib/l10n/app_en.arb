@@ -86,13 +86,28 @@
   "checklistItemHint": "Checklist item",
   "addItemButton": "Add item",
   "completedItemsSection": "Completed ({count})",
-  "@completedItemsSection": { "placeholders": { "count": { "type": "int" } } },
+  "@completedItemsSection": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "duplicateChecklistItemMessage": "Already on this list, completed",
   "restoreChecklistItemButton": "Restore",
   "noteSyncedMessage": "Note synced",
   "noteSyncedFirstTimeMessage": "Note synced for the first time",
   "notePartiallySyncedMessage": "Synced to {accepted} of {total} relays",
-  "@notePartiallySyncedMessage": { "placeholders": { "accepted": { "type": "int" }, "total": { "type": "int" } } },
+  "@notePartiallySyncedMessage": {
+    "placeholders": {
+      "accepted": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "checklistProgress": "{done} of {total} done",
   "@checklistProgress": {
     "placeholders": {
@@ -225,7 +240,7 @@
   "sectionLanguage": "Language",
   "langSystem": "System default",
   "sectionAccount": "Account",
-  "accountLocalOnlyMessage": "Using Echoes locally — not synced to Nostr",
+  "accountLocalOnlyMessage": "Using Echoes Notes locally — not synced to Nostr",
   "accountSignInButton": "Sign in",
   "accountSignedInAs": "Signed in as {npub}",
   "@accountSignedInAs": {
@@ -238,7 +253,7 @@
   "accountSignOutButton": "Sign out",
   "accountSignOutConfirmTitle": "Sign out?",
   "accountSignOutConfirmBody": "Your notes stay on this device. You can sign in again anytime.",
-  "onboardingWelcomeTitle": "Welcome to Echoes",
+  "onboardingWelcomeTitle": "Welcome to Echoes Notes",
   "onboardingIntroLocalTitle": "Your notes, always on your device",
   "onboardingIntroLocalBody": "Every note is saved locally first, so the app works fully offline. Nothing leaves your device unless you choose to sync it.",
   "onboardingIntroSyncTitle": "Optional sync over Nostr",
@@ -246,12 +261,12 @@
   "onboardingIntroEncryptionTitle": "Always encrypted",
   "onboardingIntroEncryptionBody": "Notes synced to Nostr are end-to-end encrypted, so relay operators — and everyone else — can never read their content.",
   "onboardingIntroAmberTitle": "Sign in without exposing your key",
-  "onboardingIntroAmberBody": "Use Amber to sign in: your private key stays in Amber and is never shared with Echoes.",
+  "onboardingIntroAmberBody": "Use Amber to sign in: your private key stays in Amber and is never shared with Echoes Notes.",
   "onboardingIntroSecurityTitle": "Security by design",
-  "onboardingIntroSecurityBody": "Your private key lives in your device's encrypted keystore — or, with Amber, never touches Echoes at all. Photos and voice notes are encrypted before they ever leave your device. Notes can be locked with a password, and none of it is ever included in phone backups.",
+  "onboardingIntroSecurityBody": "Your private key lives in your device's encrypted keystore — or, with Amber, never touches Echoes Notes at all. Photos and voice notes are encrypted before they ever leave your device. Notes can be locked with a password, and none of it is ever included in phone backups.",
   "onboardingNextButton": "Next",
   "onboardingBackButton": "Back",
-  "onboardingSkipButton": "Skip — use Echoes locally only",
+  "onboardingSkipButton": "Skip — use Echoes Notes locally only",
   "onboardingRelayTitle": "Choose relays for syncing",
   "onboardingRelayBody": "Relays are where your encrypted notes get stored when you sync. Add one or more — these popular ones are a good start:",
   "onboardingFinishButton": "Get started",
@@ -342,7 +357,7 @@
   "attachmentCustomUrlLabel": "Server URL",
   "attachmentProviderHint": "Some public hosts (e.g. Primal, nostr.build) reject encrypted uploads outright — they validate real image content, which ciphertext never is. Prefer a Blossom host that stores opaque blobs, or point Custom… at a self-hosted one.",
   "sectionSupport": "Support",
-  "supportEchoesTitle": "Support Echoes",
+  "supportEchoesTitle": "Support Echoes Notes",
   "lightningAddressCopied": "⚡ {address} copied to clipboard",
   "@lightningAddressCopied": {
     "placeholders": {
@@ -418,7 +433,9 @@
   "notesOnDesk": "{count} on the desk",
   "@notesOnDesk": {
     "placeholders": {
-      "count": { "type": "int" }
+      "count": {
+        "type": "int"
+      }
     }
   },
   "syncLocalLabel": "Local",
@@ -435,7 +452,9 @@
   "echoesFromNotes": "Echoes from {count} notes",
   "@echoesFromNotes": {
     "placeholders": {
-      "count": { "type": "int" }
+      "count": {
+        "type": "int"
+      }
     }
   },
   "echoesFromOneNote": "Echoes from 1 note",

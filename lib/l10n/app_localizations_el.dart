@@ -438,7 +438,8 @@ class AppLocalizationsEl extends AppLocalizations {
   String get sectionAccount => 'Λογαριασμός';
 
   @override
-  String get accountLocalOnlyMessage => 'Χρήση του Echoes τοπικά — χωρίς συγχρονισμό με το Nostr';
+  String get accountLocalOnlyMessage =>
+      'Χρήση του Echoes Notes τοπικά — χωρίς συγχρονισμό με το Nostr';
 
   @override
   String get accountSignInButton => 'Σύνδεση';
@@ -459,7 +460,7 @@ class AppLocalizationsEl extends AppLocalizations {
       'Οι σημειώσεις σας παραμένουν σε αυτή τη συσκευή. Μπορείτε να συνδεθείτε ξανά όποτε θέλετε.';
 
   @override
-  String get onboardingWelcomeTitle => 'Καλώς ήρθατε στο Echoes';
+  String get onboardingWelcomeTitle => 'Καλώς ήρθατε στο Echoes Notes';
 
   @override
   String get onboardingIntroLocalTitle => 'Οι σημειώσεις σας, πάντα στη συσκευή σας';
@@ -487,14 +488,14 @@ class AppLocalizationsEl extends AppLocalizations {
 
   @override
   String get onboardingIntroAmberBody =>
-      'Χρησιμοποιήστε το Amber για σύνδεση: το ιδιωτικό σας κλειδί παραμένει στο Amber και δεν κοινοποιείται ποτέ στο Echoes.';
+      'Χρησιμοποιήστε το Amber για σύνδεση: το ιδιωτικό σας κλειδί παραμένει στο Amber και δεν κοινοποιείται ποτέ στο Echoes Notes.';
 
   @override
   String get onboardingIntroSecurityTitle => 'Ασφάλεια εκ σχεδιασμού';
 
   @override
   String get onboardingIntroSecurityBody =>
-      'Το ιδιωτικό σας κλειδί βρίσκεται στο κρυπτογραφημένο keystore της συσκευής σας — ή, με το Amber, δεν αγγίζει καθόλου το Echoes. Οι φωτογραφίες και οι φωνητικές σημειώσεις κρυπτογραφούνται πριν φύγουν ποτέ από τη συσκευή σας. Οι σημειώσεις μπορούν να κλειδωθούν με κωδικό πρόσβασης, και τίποτα από αυτά δεν περιλαμβάνεται ποτέ σε αντίγραφα ασφαλείας του τηλεφώνου.';
+      'Το ιδιωτικό σας κλειδί βρίσκεται στο κρυπτογραφημένο keystore της συσκευής σας — ή, με το Amber, δεν αγγίζει καθόλου το Echoes Notes. Οι φωτογραφίες και οι φωνητικές σημειώσεις κρυπτογραφούνται πριν φύγουν ποτέ από τη συσκευή σας. Οι σημειώσεις μπορούν να κλειδωθούν με κωδικό πρόσβασης, και τίποτα από αυτά δεν περιλαμβάνεται ποτέ σε αντίγραφα ασφαλείας του τηλεφώνου.';
 
   @override
   String get onboardingNextButton => 'Επόμενο';
@@ -503,7 +504,7 @@ class AppLocalizationsEl extends AppLocalizations {
   String get onboardingBackButton => 'Πίσω';
 
   @override
-  String get onboardingSkipButton => 'Παράλειψη — χρήση του Echoes μόνο τοπικά';
+  String get onboardingSkipButton => 'Παράλειψη — χρήση του Echoes Notes μόνο τοπικά';
 
   @override
   String get onboardingRelayTitle => 'Επιλέξτε relays για συγχρονισμό';
@@ -644,7 +645,7 @@ class AppLocalizationsEl extends AppLocalizations {
   String get sectionSupport => 'Υποστήριξη';
 
   @override
-  String get supportEchoesTitle => 'Υποστηρίξτε το Echoes';
+  String get supportEchoesTitle => 'Υποστηρίξτε το Echoes Notes';
 
   @override
   String lightningAddressCopied(String address) {

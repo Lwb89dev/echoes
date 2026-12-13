@@ -434,7 +434,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get accountLocalOnlyMessage =>
-      'Echoes helyi használatban — nincs szinkronizálva a Nostrral';
+      'Echoes Notes helyi használatban — nincs szinkronizálva a Nostrral';
 
   @override
   String get accountSignInButton => 'Bejelentkezés';
@@ -455,7 +455,7 @@ class AppLocalizationsHu extends AppLocalizations {
       'A jegyzeteid ezen az eszközön maradnak. Bármikor újra bejelentkezhetsz.';
 
   @override
-  String get onboardingWelcomeTitle => 'Üdvözlünk az Echoesban';
+  String get onboardingWelcomeTitle => 'Üdvözlünk az Echoes Notesban';
 
   @override
   String get onboardingIntroLocalTitle => 'A jegyzeteid mindig az eszközödön';
@@ -483,14 +483,14 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get onboardingIntroAmberBody =>
-      'Használd az Ambert a bejelentkezéshez: a privát kulcsod az Amberben marad, és soha nem kerül megosztásra az Echoesszal.';
+      'Használd az Ambert a bejelentkezéshez: a privát kulcsod az Amberben marad, és soha nem kerül megosztásra az Echoes Notesszal.';
 
   @override
   String get onboardingIntroSecurityTitle => 'Beépített biztonság';
 
   @override
   String get onboardingIntroSecurityBody =>
-      'A privát kulcsod az eszközöd titkosított kulcstárolójában van — vagy az Amberrel egyáltalán nem érinti az Echoes-t. A fényképek és hangjegyzetek titkosítva vannak, mielőtt elhagynák az eszközödet. A jegyzetek jelszóval zárolhatók, és mindez soha nem kerül be a telefon biztonsági mentéseibe.';
+      'A privát kulcsod az eszközöd titkosított kulcstárolójában van — vagy az Amberrel egyáltalán nem érinti az Echoes Notes-t. A fényképek és hangjegyzetek titkosítva vannak, mielőtt elhagynák az eszközödet. A jegyzetek jelszóval zárolhatók, és mindez soha nem kerül be a telefon biztonsági mentéseibe.';
 
   @override
   String get onboardingNextButton => 'Tovább';
@@ -499,7 +499,7 @@ class AppLocalizationsHu extends AppLocalizations {
   String get onboardingBackButton => 'Vissza';
 
   @override
-  String get onboardingSkipButton => 'Kihagyás — Echoes használata csak helyben';
+  String get onboardingSkipButton => 'Kihagyás — Echoes Notes használata csak helyben';
 
   @override
   String get onboardingRelayTitle => 'Válassz relékat a szinkronizáláshoz';
@@ -639,7 +639,7 @@ class AppLocalizationsHu extends AppLocalizations {
   String get sectionSupport => 'Támogatás';
 
   @override
-  String get supportEchoesTitle => 'Támogasd az Echoest';
+  String get supportEchoesTitle => 'Támogasd az Echoes Notest';
 
   @override
   String lightningAddressCopied(String address) {

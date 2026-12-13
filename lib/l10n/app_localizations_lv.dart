@@ -435,7 +435,7 @@ class AppLocalizationsLv extends AppLocalizations {
 
   @override
   String get accountLocalOnlyMessage =>
-      'Echoes tiek izmantots lokāli — bez sinhronizācijas ar Nostr';
+      'Echoes Notes tiek izmantots lokāli — bez sinhronizācijas ar Nostr';
 
   @override
   String get accountSignInButton => 'Pierakstīties';
@@ -456,7 +456,7 @@ class AppLocalizationsLv extends AppLocalizations {
       'Jūsu piezīmes paliks šajā ierīcē. Varat pierakstīties atkārtoti jebkurā laikā.';
 
   @override
-  String get onboardingWelcomeTitle => 'Laipni lūdzam Echoes';
+  String get onboardingWelcomeTitle => 'Laipni lūdzam Echoes Notes';
 
   @override
   String get onboardingIntroLocalTitle => 'Jūsu piezīmes vienmēr jūsu ierīcē';
@@ -484,14 +484,14 @@ class AppLocalizationsLv extends AppLocalizations {
 
   @override
   String get onboardingIntroAmberBody =>
-      'Izmantojiet Amber, lai pierakstītos: jūsu privātā atslēga paliek Amber lietotnē un nekad netiek koplietota ar Echoes.';
+      'Izmantojiet Amber, lai pierakstītos: jūsu privātā atslēga paliek Amber lietotnē un nekad netiek koplietota ar Echoes Notes.';
 
   @override
   String get onboardingIntroSecurityTitle => 'Drošība pēc dizaina';
 
   @override
   String get onboardingIntroSecurityBody =>
-      'Jūsu privātā atslēga atrodas ierīces šifrētajā atslēgu krātuvē — vai, izmantojot Amber, vispār nekad nesaskaras ar Echoes. Fotoattēli un balss piezīmes tiek šifrētas, pirms tās pamet jūsu ierīci. Piezīmes var bloķēt ar paroli, un nekas no tā nekad netiek iekļauts tālruņa dublējumos.';
+      'Jūsu privātā atslēga atrodas ierīces šifrētajā atslēgu krātuvē — vai, izmantojot Amber, vispār nekad nesaskaras ar Echoes Notes. Fotoattēli un balss piezīmes tiek šifrētas, pirms tās pamet jūsu ierīci. Piezīmes var bloķēt ar paroli, un nekas no tā nekad netiek iekļauts tālruņa dublējumos.';
 
   @override
   String get onboardingNextButton => 'Tālāk';
@@ -500,7 +500,7 @@ class AppLocalizationsLv extends AppLocalizations {
   String get onboardingBackButton => 'Atpakaļ';
 
   @override
-  String get onboardingSkipButton => 'Izlaist — izmantot Echoes tikai lokāli';
+  String get onboardingSkipButton => 'Izlaist — izmantot Echoes Notes tikai lokāli';
 
   @override
   String get onboardingRelayTitle => 'Izvēlieties relejus sinhronizācijai';
@@ -640,7 +640,7 @@ class AppLocalizationsLv extends AppLocalizations {
   String get sectionSupport => 'Atbalsts';
 
   @override
-  String get supportEchoesTitle => 'Atbalsti Echoes';
+  String get supportEchoesTitle => 'Atbalsti Echoes Notes';
 
   @override
   String lightningAddressCopied(String address) {

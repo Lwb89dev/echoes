@@ -433,7 +433,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get sectionAccount => 'Account';
 
   @override
-  String get accountLocalOnlyMessage => 'Using Echoes locally — not synced to Nostr';
+  String get accountLocalOnlyMessage => 'Using Echoes Notes locally — not synced to Nostr';
 
   @override
   String get accountSignInButton => 'Sign in';
@@ -454,7 +454,7 @@ class AppLocalizationsEn extends AppLocalizations {
       'Your notes stay on this device. You can sign in again anytime.';
 
   @override
-  String get onboardingWelcomeTitle => 'Welcome to Echoes';
+  String get onboardingWelcomeTitle => 'Welcome to Echoes Notes';
 
   @override
   String get onboardingIntroLocalTitle => 'Your notes, always on your device';
@@ -482,14 +482,14 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get onboardingIntroAmberBody =>
-      'Use Amber to sign in: your private key stays in Amber and is never shared with Echoes.';
+      'Use Amber to sign in: your private key stays in Amber and is never shared with Echoes Notes.';
 
   @override
   String get onboardingIntroSecurityTitle => 'Security by design';
 
   @override
   String get onboardingIntroSecurityBody =>
-      'Your private key lives in your device\'s encrypted keystore — or, with Amber, never touches Echoes at all. Photos and voice notes are encrypted before they ever leave your device. Notes can be locked with a password, and none of it is ever included in phone backups.';
+      'Your private key lives in your device\'s encrypted keystore — or, with Amber, never touches Echoes Notes at all. Photos and voice notes are encrypted before they ever leave your device. Notes can be locked with a password, and none of it is ever included in phone backups.';
 
   @override
   String get onboardingNextButton => 'Next';
@@ -498,7 +498,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get onboardingBackButton => 'Back';
 
   @override
-  String get onboardingSkipButton => 'Skip — use Echoes locally only';
+  String get onboardingSkipButton => 'Skip — use Echoes Notes locally only';
 
   @override
   String get onboardingRelayTitle => 'Choose relays for syncing';
@@ -637,7 +637,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get sectionSupport => 'Support';
 
   @override
-  String get supportEchoesTitle => 'Support Echoes';
+  String get supportEchoesTitle => 'Support Echoes Notes';
 
   @override
   String lightningAddressCopied(String address) {

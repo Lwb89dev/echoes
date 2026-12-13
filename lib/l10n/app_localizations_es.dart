@@ -434,7 +434,8 @@ class AppLocalizationsEs extends AppLocalizations {
   String get sectionAccount => 'Cuenta';
 
   @override
-  String get accountLocalOnlyMessage => 'Usando Echoes localmente — sin sincronizar con Nostr';
+  String get accountLocalOnlyMessage =>
+      'Usando Echoes Notes localmente — sin sincronizar con Nostr';
 
   @override
   String get accountSignInButton => 'Iniciar sesión';
@@ -455,7 +456,7 @@ class AppLocalizationsEs extends AppLocalizations {
       'Tus notas permanecerán en este dispositivo. Puedes volver a iniciar sesión en cualquier momento.';
 
   @override
-  String get onboardingWelcomeTitle => 'Bienvenido a Echoes';
+  String get onboardingWelcomeTitle => 'Bienvenido a Echoes Notes';
 
   @override
   String get onboardingIntroLocalTitle => 'Tus notas, siempre en tu dispositivo';
@@ -483,14 +484,14 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get onboardingIntroAmberBody =>
-      'Usa Amber para iniciar sesión: tu clave privada permanece en Amber y nunca se comparte con Echoes.';
+      'Usa Amber para iniciar sesión: tu clave privada permanece en Amber y nunca se comparte con Echoes Notes.';
 
   @override
   String get onboardingIntroSecurityTitle => 'Seguridad desde el diseño';
 
   @override
   String get onboardingIntroSecurityBody =>
-      'Tu clave privada vive en el almacén de claves cifrado de tu dispositivo — o, con Amber, nunca llega a tocar Echoes. Las fotos y notas de voz se cifran antes de salir de tu dispositivo. Las notas se pueden bloquear con una contraseña, y nada de esto se incluye nunca en las copias de seguridad del teléfono.';
+      'Tu clave privada vive en el almacén de claves cifrado de tu dispositivo — o, con Amber, nunca llega a tocar Echoes Notes. Las fotos y notas de voz se cifran antes de salir de tu dispositivo. Las notas se pueden bloquear con una contraseña, y nada de esto se incluye nunca en las copias de seguridad del teléfono.';
 
   @override
   String get onboardingNextButton => 'Siguiente';
@@ -499,7 +500,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get onboardingBackButton => 'Atrás';
 
   @override
-  String get onboardingSkipButton => 'Omitir — usar Echoes solo localmente';
+  String get onboardingSkipButton => 'Omitir — usar Echoes Notes solo localmente';
 
   @override
   String get onboardingRelayTitle => 'Elige relays para sincronizar';
@@ -640,7 +641,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get sectionSupport => 'Apoyo';
 
   @override
-  String get supportEchoesTitle => 'Apoya a Echoes';
+  String get supportEchoesTitle => 'Apoya a Echoes Notes';
 
   @override
   String lightningAddressCopied(String address) {

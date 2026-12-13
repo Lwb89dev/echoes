@@ -434,7 +434,8 @@ class AppLocalizationsMt extends AppLocalizations {
   String get sectionAccount => 'Kont';
 
   @override
-  String get accountLocalOnlyMessage => 'Qed tuża Echoes lokalment — mhux sinkronizzat ma\' Nostr';
+  String get accountLocalOnlyMessage =>
+      'Qed tuża Echoes Notes lokalment — mhux sinkronizzat ma\' Nostr';
 
   @override
   String get accountSignInButton => 'Idħol';
@@ -455,7 +456,7 @@ class AppLocalizationsMt extends AppLocalizations {
       'In-noti tiegħek jibqgħu f\'dan l-apparat. Tista\' terġa\' tidħol fi kwalunkwe ħin.';
 
   @override
-  String get onboardingWelcomeTitle => 'Merħba f\'Echoes';
+  String get onboardingWelcomeTitle => 'Merħba f\'Echoes Notes';
 
   @override
   String get onboardingIntroLocalTitle => 'In-noti tiegħek, dejjem fuq l-apparat tiegħek';
@@ -483,14 +484,14 @@ class AppLocalizationsMt extends AppLocalizations {
 
   @override
   String get onboardingIntroAmberBody =>
-      'Uża Amber biex tidħol: iċ-ċavetta privata tiegħek tibqa\' f\'Amber u qatt ma tinqasam ma\' Echoes.';
+      'Uża Amber biex tidħol: iċ-ċavetta privata tiegħek tibqa\' f\'Amber u qatt ma tinqasam ma\' Echoes Notes.';
 
   @override
   String get onboardingIntroSecurityTitle => 'Sigurtà mid-disinn';
 
   @override
   String get onboardingIntroSecurityBody =>
-      'Iċ-ċavetta privata tiegħek tgħix fil-ħażna taċ-ċwievet kriptata tal-apparat tiegħek — jew, b\'Amber, qatt ma tmiss Echoes. Ir-ritratti u n-noti tal-vuċi jiġu kriptati qabel ma jitilqu mill-apparat tiegħek. In-noti jistgħu jiġu msakkra b\'password, u xejn minn dan qatt ma jiġi inkluż fil-backups tat-telefon.';
+      'Iċ-ċavetta privata tiegħek tgħix fil-ħażna taċ-ċwievet kriptata tal-apparat tiegħek — jew, b\'Amber, qatt ma tmiss Echoes Notes. Ir-ritratti u n-noti tal-vuċi jiġu kriptati qabel ma jitilqu mill-apparat tiegħek. In-noti jistgħu jiġu msakkra b\'password, u xejn minn dan qatt ma jiġi inkluż fil-backups tat-telefon.';
 
   @override
   String get onboardingNextButton => 'Li jmiss';
@@ -499,7 +500,7 @@ class AppLocalizationsMt extends AppLocalizations {
   String get onboardingBackButton => 'Lura';
 
   @override
-  String get onboardingSkipButton => 'Aqbeż — uża Echoes lokalment biss';
+  String get onboardingSkipButton => 'Aqbeż — uża Echoes Notes lokalment biss';
 
   @override
   String get onboardingRelayTitle => 'Agħżel relays għas-sinkronizzazzjoni';
@@ -639,7 +640,7 @@ class AppLocalizationsMt extends AppLocalizations {
   String get sectionSupport => 'Appoġġ';
 
   @override
-  String get supportEchoesTitle => 'Appoġġja lil Echoes';
+  String get supportEchoesTitle => 'Appoġġja lil Echoes Notes';
 
   @override
   String lightningAddressCopied(String address) {

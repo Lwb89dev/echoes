@@ -434,7 +434,8 @@ class AppLocalizationsHr extends AppLocalizations {
   String get sectionAccount => 'Račun';
 
   @override
-  String get accountLocalOnlyMessage => 'Echoes se koristi lokalno — bez sinkronizacije s Nostrom';
+  String get accountLocalOnlyMessage =>
+      'Echoes Notes se koristi lokalno — bez sinkronizacije s Nostrom';
 
   @override
   String get accountSignInButton => 'Prijava';
@@ -455,7 +456,7 @@ class AppLocalizationsHr extends AppLocalizations {
       'Vaše bilješke ostaju na ovom uređaju. Možete se ponovno prijaviti u bilo kojem trenutku.';
 
   @override
-  String get onboardingWelcomeTitle => 'Dobrodošli u Echoes';
+  String get onboardingWelcomeTitle => 'Dobrodošli u Echoes Notes';
 
   @override
   String get onboardingIntroLocalTitle => 'Vaše bilješke, uvijek na vašem uređaju';
@@ -483,14 +484,14 @@ class AppLocalizationsHr extends AppLocalizations {
 
   @override
   String get onboardingIntroAmberBody =>
-      'Koristite Amber za prijavu: vaš privatni ključ ostaje u Amberu i nikada se ne dijeli s Echoesom.';
+      'Koristite Amber za prijavu: vaš privatni ključ ostaje u Amberu i nikada se ne dijeli s Echoes Notesom.';
 
   @override
   String get onboardingIntroSecurityTitle => 'Sigurnost po dizajnu';
 
   @override
   String get onboardingIntroSecurityBody =>
-      'Vaš privatni ključ nalazi se u šifriranom spremištu ključeva vašeg uređaja — ili, uz Amber, uopće ne dolazi u dodir s Echoesom. Fotografije i glasovne bilješke šifriraju se prije nego što ikada napuste vaš uređaj. Bilješke se mogu zaključati lozinkom, a ništa od toga nikada se ne uključuje u sigurnosne kopije telefona.';
+      'Vaš privatni ključ nalazi se u šifriranom spremištu ključeva vašeg uređaja — ili, uz Amber, uopće ne dolazi u dodir s Echoes Notesom. Fotografije i glasovne bilješke šifriraju se prije nego što ikada napuste vaš uređaj. Bilješke se mogu zaključati lozinkom, a ništa od toga nikada se ne uključuje u sigurnosne kopije telefona.';
 
   @override
   String get onboardingNextButton => 'Dalje';
@@ -499,7 +500,7 @@ class AppLocalizationsHr extends AppLocalizations {
   String get onboardingBackButton => 'Natrag';
 
   @override
-  String get onboardingSkipButton => 'Preskoči — koristi Echoes samo lokalno';
+  String get onboardingSkipButton => 'Preskoči — koristi Echoes Notes samo lokalno';
 
   @override
   String get onboardingRelayTitle => 'Odaberite releje za sinkronizaciju';
@@ -639,7 +640,7 @@ class AppLocalizationsHr extends AppLocalizations {
   String get sectionSupport => 'Podrška';
 
   @override
-  String get supportEchoesTitle => 'Podrži Echoes';
+  String get supportEchoesTitle => 'Podrži Echoes Notes';
 
   @override
   String lightningAddressCopied(String address) {

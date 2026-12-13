@@ -435,7 +435,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get sectionAccount => 'Cont';
 
   @override
-  String get accountLocalOnlyMessage => 'Echoes este folosit local — nesincronizat cu Nostr';
+  String get accountLocalOnlyMessage => 'Echoes Notes este folosit local — nesincronizat cu Nostr';
 
   @override
   String get accountSignInButton => 'Conectare';
@@ -456,7 +456,7 @@ class AppLocalizationsRo extends AppLocalizations {
       'Notițele tale rămân pe acest dispozitiv. Te poți conecta din nou oricând.';
 
   @override
-  String get onboardingWelcomeTitle => 'Bine ai venit în Echoes';
+  String get onboardingWelcomeTitle => 'Bine ai venit în Echoes Notes';
 
   @override
   String get onboardingIntroLocalTitle => 'Notițele tale, mereu pe dispozitivul tău';
@@ -484,14 +484,14 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get onboardingIntroAmberBody =>
-      'Folosește Amber pentru conectare: cheia ta privată rămâne în Amber și nu este niciodată partajată cu Echoes.';
+      'Folosește Amber pentru conectare: cheia ta privată rămâne în Amber și nu este niciodată partajată cu Echoes Notes.';
 
   @override
   String get onboardingIntroSecurityTitle => 'Securitate prin design';
 
   @override
   String get onboardingIntroSecurityBody =>
-      'Cheia ta privată se află în depozitul de chei criptat al dispozitivului — sau, cu Amber, nu atinge niciodată Echoes. Fotografiile și notițele vocale sunt criptate înainte de a părăsi dispozitivul. Notițele pot fi blocate cu o parolă, iar nimic din toate acestea nu este inclus vreodată în copiile de rezervă ale telefonului.';
+      'Cheia ta privată se află în depozitul de chei criptat al dispozitivului — sau, cu Amber, nu atinge niciodată Echoes Notes. Fotografiile și notițele vocale sunt criptate înainte de a părăsi dispozitivul. Notițele pot fi blocate cu o parolă, iar nimic din toate acestea nu este inclus vreodată în copiile de rezervă ale telefonului.';
 
   @override
   String get onboardingNextButton => 'Înainte';
@@ -500,7 +500,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get onboardingBackButton => 'Înapoi';
 
   @override
-  String get onboardingSkipButton => 'Omite — folosește Echoes doar local';
+  String get onboardingSkipButton => 'Omite — folosește Echoes Notes doar local';
 
   @override
   String get onboardingRelayTitle => 'Alege relee pentru sincronizare';
@@ -640,7 +640,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get sectionSupport => 'Susținere';
 
   @override
-  String get supportEchoesTitle => 'Susține Echoes';
+  String get supportEchoesTitle => 'Susține Echoes Notes';
 
   @override
   String lightningAddressCopied(String address) {

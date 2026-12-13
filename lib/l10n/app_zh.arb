@@ -58,13 +58,28 @@
   "checklistItemHint": "清单项",
   "addItemButton": "添加项目",
   "completedItemsSection": "已完成 ({count})",
-  "@completedItemsSection": { "placeholders": { "count": { "type": "int" } } },
+  "@completedItemsSection": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "duplicateChecklistItemMessage": "已在此列表中，已完成",
   "restoreChecklistItemButton": "恢复",
   "noteSyncedMessage": "笔记已同步",
   "noteSyncedFirstTimeMessage": "笔记已首次同步",
   "notePartiallySyncedMessage": "已同步到 {total} 个中继中的 {accepted} 个",
-  "@notePartiallySyncedMessage": { "placeholders": { "accepted": { "type": "int" }, "total": { "type": "int" } } },
+  "@notePartiallySyncedMessage": {
+    "placeholders": {
+      "accepted": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "checklistProgress": "已完成 {done}/{total}",
   "showCompletedItemsTooltip": "显示已完成项",
   "hideCompletedItemsTooltip": "隐藏已完成项",
@@ -159,13 +174,13 @@
   "sectionLanguage": "语言",
   "langSystem": "系统默认",
   "sectionAccount": "账户",
-  "accountLocalOnlyMessage": "正在本地使用 Echoes——未与 Nostr 同步",
+  "accountLocalOnlyMessage": "正在本地使用 Echoes Notes——未与 Nostr 同步",
   "accountSignInButton": "登录",
   "accountSignedInAs": "已以 {npub} 身份登录",
   "accountSignOutButton": "退出登录",
   "accountSignOutConfirmTitle": "要退出登录吗？",
   "accountSignOutConfirmBody": "您的笔记将保留在此设备上。您可以随时重新登录。",
-  "onboardingWelcomeTitle": "欢迎使用 Echoes",
+  "onboardingWelcomeTitle": "欢迎使用 Echoes Notes",
   "onboardingIntroLocalTitle": "您的笔记，始终在您的设备上",
   "onboardingIntroLocalBody": "每条笔记都会先保存在本地，因此应用可以完全离线使用。除非您选择同步，否则任何内容都不会离开您的设备。",
   "onboardingIntroSyncTitle": "通过 Nostr 进行可选同步",
@@ -173,12 +188,12 @@
   "onboardingIntroEncryptionTitle": "始终加密",
   "onboardingIntroEncryptionBody": "同步到 Nostr 的笔记均经过端到端加密，因此中继运营者及其他任何人都无法读取其内容。",
   "onboardingIntroAmberTitle": "登录时无需暴露您的密钥",
-  "onboardingIntroAmberBody": "使用 Amber 登录：您的私钥保留在 Amber 中，绝不会与 Echoes 共享。",
+  "onboardingIntroAmberBody": "使用 Amber 登录：您的私钥保留在 Amber 中，绝不会与 Echoes Notes 共享。",
   "onboardingIntroSecurityTitle": "设计即安全",
-  "onboardingIntroSecurityBody": "您的私钥保存在设备的加密密钥库中——如果使用 Amber，则完全不会接触 Echoes。照片和语音笔记在离开设备之前就已加密。笔记可以用密码锁定，且这些内容永远不会包含在手机备份中。",
+  "onboardingIntroSecurityBody": "您的私钥保存在设备的加密密钥库中——如果使用 Amber，则完全不会接触 Echoes Notes。照片和语音笔记在离开设备之前就已加密。笔记可以用密码锁定，且这些内容永远不会包含在手机备份中。",
   "onboardingNextButton": "下一步",
   "onboardingBackButton": "返回",
-  "onboardingSkipButton": "跳过——仅在本地使用 Echoes",
+  "onboardingSkipButton": "跳过——仅在本地使用 Echoes Notes",
   "onboardingRelayTitle": "选择用于同步的中继",
   "onboardingRelayBody": "中继是您同步时加密笔记的存储位置。添加一个或多个——以下这些热门中继是不错的起点：",
   "onboardingFinishButton": "开始使用",
@@ -217,7 +232,7 @@
   "attachmentCustomUrlLabel": "服务器URL",
   "attachmentProviderHint": "部分公共主机（如 Primal、nostr.build）会直接拒绝加密上传 — 它们校验真实图片内容，而加密数据永远不是。请选择存储不透明数据的 Blossom 主机，或将「自定义…」指向自托管主机。",
   "sectionSupport": "支持",
-  "supportEchoesTitle": "支持 Echoes",
+  "supportEchoesTitle": "支持 Echoes Notes",
   "lightningAddressCopied": "⚡ {address} 已复制到剪贴板",
   "cancelButton": "取消",
   "passwordLabel": "密码",

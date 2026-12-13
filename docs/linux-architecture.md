@@ -1,18 +1,18 @@
-# Echoes Linux desktop architecture
+# Echoes Notes Linux desktop architecture
 
 Status: Phase 0–1 (audit + architecture) complete; implementation phased below.
 Audience: contributors working on the Linux desktop integration.
 
-Sibling project: **Astraea** solved the same problem for calendars. Its
+Sibling project: **Echoes Calendar** (repo `astraea`) solved the same problem for calendars. Its
 `docs/linux-architecture.md` is the reference; this document deliberately
-mirrors it and calls out only where Echoes must differ. Where nothing is
-said, Astraea's decision applies unchanged.
+mirrors it and calls out only where Echoes Notes must differ. Where nothing is
+said, Echoes Calendar's decision applies unchanged.
 
 ## Components
 
 ```
 ┌────────────────────┐ ┌──────────────────┐ ┌───────────────┐ ┌──────────────┐
-│  Echoes Desktop    │ │ GNOME Shell      │ │ COSMIC applet │ │ Quick Capture│
+│  Echoes Notes      │ │ GNOME Shell      │ │ COSMIC applet │ │ Quick Capture│
 │  (Flutter, GTK)    │ │ extension (GJS)  │ │ (Rust,        │ │ (Rust, GTK4) │
 │  full notes UI     │ │ top-bar popup:   │ │  libcosmic)   │ │ Spotlight-   │
 │  editor, tags,     │ │ search + pinned  │ │ same popup    │ │ like, global │

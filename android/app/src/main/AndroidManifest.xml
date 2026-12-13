@@ -19,7 +19,7 @@
         are redundant once backup is disabled outright.
     -->
     <application
-        android:label="Echoes"
+        android:label="Notes"
         android:name="${applicationName}"
         android:allowBackup="false"
         android:fullBackupContent="false"

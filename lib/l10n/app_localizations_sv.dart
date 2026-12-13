@@ -433,7 +433,8 @@ class AppLocalizationsSv extends AppLocalizations {
   String get sectionAccount => 'Konto';
 
   @override
-  String get accountLocalOnlyMessage => 'Använder Echoes lokalt — synkroniseras inte med Nostr';
+  String get accountLocalOnlyMessage =>
+      'Använder Echoes Notes lokalt — synkroniseras inte med Nostr';
 
   @override
   String get accountSignInButton => 'Logga in';
@@ -454,7 +455,7 @@ class AppLocalizationsSv extends AppLocalizations {
       'Dina anteckningar finns kvar på den här enheten. Du kan logga in igen när som helst.';
 
   @override
-  String get onboardingWelcomeTitle => 'Välkommen till Echoes';
+  String get onboardingWelcomeTitle => 'Välkommen till Echoes Notes';
 
   @override
   String get onboardingIntroLocalTitle => 'Dina anteckningar, alltid på din enhet';
@@ -482,14 +483,14 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get onboardingIntroAmberBody =>
-      'Använd Amber för att logga in: din privata nyckel stannar i Amber och delas aldrig med Echoes.';
+      'Använd Amber för att logga in: din privata nyckel stannar i Amber och delas aldrig med Echoes Notes.';
 
   @override
   String get onboardingIntroSecurityTitle => 'Säkerhet från grunden';
 
   @override
   String get onboardingIntroSecurityBody =>
-      'Din privata nyckel finns i enhetens krypterade nyckellager — eller, med Amber, rör den aldrig Echoes alls. Foton och röstanteckningar krypteras innan de någonsin lämnar din enhet. Anteckningar kan låsas med ett lösenord, och inget av detta ingår någonsin i telefonens säkerhetskopior.';
+      'Din privata nyckel finns i enhetens krypterade nyckellager — eller, med Amber, rör den aldrig Echoes Notes alls. Foton och röstanteckningar krypteras innan de någonsin lämnar din enhet. Anteckningar kan låsas med ett lösenord, och inget av detta ingår någonsin i telefonens säkerhetskopior.';
 
   @override
   String get onboardingNextButton => 'Nästa';
@@ -498,7 +499,7 @@ class AppLocalizationsSv extends AppLocalizations {
   String get onboardingBackButton => 'Tillbaka';
 
   @override
-  String get onboardingSkipButton => 'Hoppa över — använd Echoes endast lokalt';
+  String get onboardingSkipButton => 'Hoppa över — använd Echoes Notes endast lokalt';
 
   @override
   String get onboardingRelayTitle => 'Välj reläer för synkronisering';
@@ -639,7 +640,7 @@ class AppLocalizationsSv extends AppLocalizations {
   String get sectionSupport => 'Stöd';
 
   @override
-  String get supportEchoesTitle => 'Stöd Echoes';
+  String get supportEchoesTitle => 'Stöd Echoes Notes';
 
   @override
   String lightningAddressCopied(String address) {

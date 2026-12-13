@@ -58,13 +58,28 @@
   "checklistItemHint": "Mír seicliosta",
   "addItemButton": "Cuir mír leis",
   "completedItemsSection": "Críochnaithe ({count})",
-  "@completedItemsSection": { "placeholders": { "count": { "type": "int" } } },
+  "@completedItemsSection": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "duplicateChecklistItemMessage": "Ar an liosta seo cheana, críochnaithe",
   "restoreChecklistItemButton": "Athchóirigh",
   "noteSyncedMessage": "Nóta sioncronaithe",
   "noteSyncedFirstTimeMessage": "Sioncronaíodh an nóta den chéad uair",
   "notePartiallySyncedMessage": "Sioncronaithe le {accepted} as {total} athsheachadán",
-  "@notePartiallySyncedMessage": { "placeholders": { "accepted": { "type": "int" }, "total": { "type": "int" } } },
+  "@notePartiallySyncedMessage": {
+    "placeholders": {
+      "accepted": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "checklistProgress": "{done} as {total} déanta",
   "showCompletedItemsTooltip": "Taispeáin míreanna déanta",
   "hideCompletedItemsTooltip": "Folaigh míreanna déanta",
@@ -159,13 +174,13 @@
   "sectionLanguage": "Teanga",
   "langSystem": "Réamhshocrú an chórais",
   "sectionAccount": "Cuntas",
-  "accountLocalOnlyMessage": "Echoes á úsáid go háitiúil — gan sioncronú le Nostr",
+  "accountLocalOnlyMessage": "Echoes Notes á úsáid go háitiúil — gan sioncronú le Nostr",
   "accountSignInButton": "Sínigh isteach",
   "accountSignedInAs": "Sínithe isteach mar {npub}",
   "accountSignOutButton": "Sínigh amach",
   "accountSignOutConfirmTitle": "Sínigh amach?",
   "accountSignOutConfirmBody": "Fanann do chuid nótaí ar an ngléas seo. Is féidir leat síniú isteach arís am ar bith.",
-  "onboardingWelcomeTitle": "Fáilte go Echoes",
+  "onboardingWelcomeTitle": "Fáilte go Echoes Notes",
   "onboardingIntroLocalTitle": "Do chuid nótaí, i gcónaí ar do ghléas",
   "onboardingIntroLocalBody": "Sábháiltear gach nóta go háitiúil ar dtús, mar sin oibríonn an aip go hiomlán as líne. Ní fhágann tada do ghléas mura roghnaíonn tú é a shioncronú.",
   "onboardingIntroSyncTitle": "Sioncronú roghnach trí Nostr",
@@ -173,12 +188,12 @@
   "onboardingIntroEncryptionTitle": "Criptithe i gcónaí",
   "onboardingIntroEncryptionBody": "Tá nótaí atá sioncronaithe le Nostr criptithe ó cheann go ceann, sa chaoi nach féidir le hoibreoirí athsheachadáin — ná duine ar bith eile — a bhfuil iontu a léamh riamh.",
   "onboardingIntroAmberTitle": "Sínigh isteach gan d'eochair a nochtadh",
-  "onboardingIntroAmberBody": "Bain úsáid as Amber le síniú isteach: fanann d'eochair phríobháideach in Amber agus ní roinntear le Echoes í riamh.",
+  "onboardingIntroAmberBody": "Bain úsáid as Amber le síniú isteach: fanann d'eochair phríobháideach in Amber agus ní roinntear le Echoes Notes í riamh.",
   "onboardingIntroSecurityTitle": "Slándáil ó dhearadh",
-  "onboardingIntroSecurityBody": "Tá d'eochair phríobháideach i stór eochracha criptithe do ghléis — nó, le Amber, ní bhaineann sé le Echoes ar chor ar bith. Déantar grianghraif agus nótaí gutha a chriptiú sula bhfágann siad do ghléas riamh. Is féidir nótaí a ghlasáil le pasfhocal, agus ní chuirtear aon rud díobh seo riamh i gcúltacaí fóin.",
+  "onboardingIntroSecurityBody": "Tá d'eochair phríobháideach i stór eochracha criptithe do ghléis — nó, le Amber, ní bhaineann sé le Echoes Notes ar chor ar bith. Déantar grianghraif agus nótaí gutha a chriptiú sula bhfágann siad do ghléas riamh. Is féidir nótaí a ghlasáil le pasfhocal, agus ní chuirtear aon rud díobh seo riamh i gcúltacaí fóin.",
   "onboardingNextButton": "Ar aghaidh",
   "onboardingBackButton": "Siar",
-  "onboardingSkipButton": "Ná bac — úsáid Echoes go háitiúil amháin",
+  "onboardingSkipButton": "Ná bac — úsáid Echoes Notes go háitiúil amháin",
   "onboardingRelayTitle": "Roghnaigh athsheachadáin le haghaidh sioncronaithe",
   "onboardingRelayBody": "Is iad athsheachadáin an áit a stóráiltear do chuid nótaí criptithe nuair a shioncronaíonn tú. Cuir ceann amháin nó níos mó leis — is tús maith iad seo atá coitianta:",
   "onboardingFinishButton": "Tosaigh",
@@ -217,7 +232,7 @@
   "attachmentCustomUrlLabel": "URL an fhreastalaí",
   "attachmentProviderHint": "Diúltaíonn roinnt óstach poiblí (m.sh. Primal, nostr.build) d'uaslódálacha criptithe — seiceálann siad fíorábhar íomhá, rud nach mbíonn sonraí criptithe riamh. Roghnaigh óstach Blossom a stórálann sonraí teimhneacha, nó dírigh Saincheaptha… ar cheann féinóstáilte.",
   "sectionSupport": "Tacaíocht",
-  "supportEchoesTitle": "Tacaigh le Echoes",
+  "supportEchoesTitle": "Tacaigh le Echoes Notes",
   "lightningAddressCopied": "⚡ Cóipeáladh {address} chuig an ngearrthaisce",
   "cancelButton": "Cealaigh",
   "passwordLabel": "Focal faire",

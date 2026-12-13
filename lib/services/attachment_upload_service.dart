@@ -454,7 +454,7 @@ class AttachmentUploadService {
         if (declared != null && declared > maxBytes) {
           throw StateError('Attachment body declares $declared bytes, over the $maxBytes cap.');
         }
-        return _readBytesBounded(response.stream, maxBytes);
+        return await _readBytesBounded(response.stream, maxBytes);
       }
       throw StateError('Attachment download exceeded the redirect limit.');
     } finally {
@@ -712,7 +712,7 @@ class AttachmentUploadService {
     final event = await _nostrService.signGenericEvent(
       kind: AppConstants.blossomAuthEventKind,
       tags: tags,
-      content: 'Echoes: $verb attachment',
+      content: 'Echoes Notes: $verb attachment',
       author: author,
     );
     final encoded = base64Url.encode(utf8.encode(jsonEncode(event.toMap())));

@@ -434,7 +434,7 @@ class AppLocalizationsGa extends AppLocalizations {
   String get sectionAccount => 'Cuntas';
 
   @override
-  String get accountLocalOnlyMessage => 'Echoes á úsáid go háitiúil — gan sioncronú le Nostr';
+  String get accountLocalOnlyMessage => 'Echoes Notes á úsáid go háitiúil — gan sioncronú le Nostr';
 
   @override
   String get accountSignInButton => 'Sínigh isteach';
@@ -455,7 +455,7 @@ class AppLocalizationsGa extends AppLocalizations {
       'Fanann do chuid nótaí ar an ngléas seo. Is féidir leat síniú isteach arís am ar bith.';
 
   @override
-  String get onboardingWelcomeTitle => 'Fáilte go Echoes';
+  String get onboardingWelcomeTitle => 'Fáilte go Echoes Notes';
 
   @override
   String get onboardingIntroLocalTitle => 'Do chuid nótaí, i gcónaí ar do ghléas';
@@ -483,14 +483,14 @@ class AppLocalizationsGa extends AppLocalizations {
 
   @override
   String get onboardingIntroAmberBody =>
-      'Bain úsáid as Amber le síniú isteach: fanann d\'eochair phríobháideach in Amber agus ní roinntear le Echoes í riamh.';
+      'Bain úsáid as Amber le síniú isteach: fanann d\'eochair phríobháideach in Amber agus ní roinntear le Echoes Notes í riamh.';
 
   @override
   String get onboardingIntroSecurityTitle => 'Slándáil ó dhearadh';
 
   @override
   String get onboardingIntroSecurityBody =>
-      'Tá d\'eochair phríobháideach i stór eochracha criptithe do ghléis — nó, le Amber, ní bhaineann sé le Echoes ar chor ar bith. Déantar grianghraif agus nótaí gutha a chriptiú sula bhfágann siad do ghléas riamh. Is féidir nótaí a ghlasáil le pasfhocal, agus ní chuirtear aon rud díobh seo riamh i gcúltacaí fóin.';
+      'Tá d\'eochair phríobháideach i stór eochracha criptithe do ghléis — nó, le Amber, ní bhaineann sé le Echoes Notes ar chor ar bith. Déantar grianghraif agus nótaí gutha a chriptiú sula bhfágann siad do ghléas riamh. Is féidir nótaí a ghlasáil le pasfhocal, agus ní chuirtear aon rud díobh seo riamh i gcúltacaí fóin.';
 
   @override
   String get onboardingNextButton => 'Ar aghaidh';
@@ -499,7 +499,7 @@ class AppLocalizationsGa extends AppLocalizations {
   String get onboardingBackButton => 'Siar';
 
   @override
-  String get onboardingSkipButton => 'Ná bac — úsáid Echoes go háitiúil amháin';
+  String get onboardingSkipButton => 'Ná bac — úsáid Echoes Notes go háitiúil amháin';
 
   @override
   String get onboardingRelayTitle => 'Roghnaigh athsheachadáin le haghaidh sioncronaithe';
@@ -639,7 +639,7 @@ class AppLocalizationsGa extends AppLocalizations {
   String get sectionSupport => 'Tacaíocht';
 
   @override
-  String get supportEchoesTitle => 'Tacaigh le Echoes';
+  String get supportEchoesTitle => 'Tacaigh le Echoes Notes';
 
   @override
   String lightningAddressCopied(String address) {

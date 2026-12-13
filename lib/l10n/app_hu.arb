@@ -58,13 +58,28 @@
   "checklistItemHint": "Listaelem",
   "addItemButton": "Elem hozzáadása",
   "completedItemsSection": "Kész ({count})",
-  "@completedItemsSection": { "placeholders": { "count": { "type": "int" } } },
+  "@completedItemsSection": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "duplicateChecklistItemMessage": "Már a listán van, kész",
   "restoreChecklistItemButton": "Visszaállítás",
   "noteSyncedMessage": "Jegyzet szinkronizálva",
   "noteSyncedFirstTimeMessage": "A jegyzet először lett szinkronizálva",
   "notePartiallySyncedMessage": "Szinkronizálva {total} relayből {accepted} relayre",
-  "@notePartiallySyncedMessage": { "placeholders": { "accepted": { "type": "int" }, "total": { "type": "int" } } },
+  "@notePartiallySyncedMessage": {
+    "placeholders": {
+      "accepted": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "checklistProgress": "{done}/{total} kész",
   "showCompletedItemsTooltip": "Kész elemek megjelenítése",
   "hideCompletedItemsTooltip": "Kész elemek elrejtése",
@@ -159,13 +174,13 @@
   "sectionLanguage": "Nyelv",
   "langSystem": "Rendszer alapértelmezése",
   "sectionAccount": "Fiók",
-  "accountLocalOnlyMessage": "Echoes helyi használatban — nincs szinkronizálva a Nostrral",
+  "accountLocalOnlyMessage": "Echoes Notes helyi használatban — nincs szinkronizálva a Nostrral",
   "accountSignInButton": "Bejelentkezés",
   "accountSignedInAs": "Bejelentkezve mint {npub}",
   "accountSignOutButton": "Kijelentkezés",
   "accountSignOutConfirmTitle": "Kijelentkezel?",
   "accountSignOutConfirmBody": "A jegyzeteid ezen az eszközön maradnak. Bármikor újra bejelentkezhetsz.",
-  "onboardingWelcomeTitle": "Üdvözlünk az Echoesban",
+  "onboardingWelcomeTitle": "Üdvözlünk az Echoes Notesban",
   "onboardingIntroLocalTitle": "A jegyzeteid mindig az eszközödön",
   "onboardingIntroLocalBody": "Minden jegyzet először helyben kerül mentésre, így az alkalmazás teljesen offline is működik. Semmi sem hagyja el az eszközödet, hacsak nem választod a szinkronizálást.",
   "onboardingIntroSyncTitle": "Opcionális szinkronizálás Nostron keresztül",
@@ -173,12 +188,12 @@
   "onboardingIntroEncryptionTitle": "Mindig titkosítva",
   "onboardingIntroEncryptionBody": "A Nostrra szinkronizált jegyzetek végpontok közötti titkosítással vannak védve, így a relé üzemeltetői — és mindenki más — soha nem olvashatják a tartalmukat.",
   "onboardingIntroAmberTitle": "Jelentkezz be a kulcsod felfedése nélkül",
-  "onboardingIntroAmberBody": "Használd az Ambert a bejelentkezéshez: a privát kulcsod az Amberben marad, és soha nem kerül megosztásra az Echoesszal.",
+  "onboardingIntroAmberBody": "Használd az Ambert a bejelentkezéshez: a privát kulcsod az Amberben marad, és soha nem kerül megosztásra az Echoes Notesszal.",
   "onboardingIntroSecurityTitle": "Beépített biztonság",
-  "onboardingIntroSecurityBody": "A privát kulcsod az eszközöd titkosított kulcstárolójában van — vagy az Amberrel egyáltalán nem érinti az Echoes-t. A fényképek és hangjegyzetek titkosítva vannak, mielőtt elhagynák az eszközödet. A jegyzetek jelszóval zárolhatók, és mindez soha nem kerül be a telefon biztonsági mentéseibe.",
+  "onboardingIntroSecurityBody": "A privát kulcsod az eszközöd titkosított kulcstárolójában van — vagy az Amberrel egyáltalán nem érinti az Echoes Notes-t. A fényképek és hangjegyzetek titkosítva vannak, mielőtt elhagynák az eszközödet. A jegyzetek jelszóval zárolhatók, és mindez soha nem kerül be a telefon biztonsági mentéseibe.",
   "onboardingNextButton": "Tovább",
   "onboardingBackButton": "Vissza",
-  "onboardingSkipButton": "Kihagyás — Echoes használata csak helyben",
+  "onboardingSkipButton": "Kihagyás — Echoes Notes használata csak helyben",
   "onboardingRelayTitle": "Válassz relékat a szinkronizáláshoz",
   "onboardingRelayBody": "A relék azok a helyek, ahol a titkosított jegyzeteid tárolódnak szinkronizáláskor. Adj hozzá egyet vagy többet — ezek a népszerűek jó kezdésnek számítanak:",
   "onboardingFinishButton": "Kezdés",
@@ -217,7 +232,7 @@
   "attachmentCustomUrlLabel": "Szerver URL",
   "attachmentProviderHint": "Egyes nyilvános kiszolgálók (pl. Primal, nostr.build) eleve elutasítják a titkosított feltöltéseket — valódi képtartalmat ellenőriznek, ami a titkosított adat sosem. Válassz olyan Blossom kiszolgálót, amely nyers adatokat tárol, vagy állítsd az Egyéni… opciót sajátra.",
   "sectionSupport": "Támogatás",
-  "supportEchoesTitle": "Támogasd az Echoest",
+  "supportEchoesTitle": "Támogasd az Echoes Notest",
   "lightningAddressCopied": "⚡ {address} vágólapra másolva",
   "cancelButton": "Mégse",
   "passwordLabel": "Jelszó",

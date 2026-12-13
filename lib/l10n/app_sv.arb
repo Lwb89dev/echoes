@@ -58,13 +58,28 @@
   "checklistItemHint": "Checklisteobjekt",
   "addItemButton": "Lägg till objekt",
   "completedItemsSection": "Klara ({count})",
-  "@completedItemsSection": { "placeholders": { "count": { "type": "int" } } },
+  "@completedItemsSection": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "duplicateChecklistItemMessage": "Finns redan i listan, klar",
   "restoreChecklistItemButton": "Återställ",
   "noteSyncedMessage": "Anteckning synkroniserad",
   "noteSyncedFirstTimeMessage": "Anteckning synkroniserad för första gången",
   "notePartiallySyncedMessage": "Synkroniserad till {accepted} av {total} reläer",
-  "@notePartiallySyncedMessage": { "placeholders": { "accepted": { "type": "int" }, "total": { "type": "int" } } },
+  "@notePartiallySyncedMessage": {
+    "placeholders": {
+      "accepted": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "checklistProgress": "{done} av {total} klara",
   "showCompletedItemsTooltip": "Visa klara punkter",
   "hideCompletedItemsTooltip": "Dölj klara punkter",
@@ -159,13 +174,13 @@
   "sectionLanguage": "Språk",
   "langSystem": "Systemstandard",
   "sectionAccount": "Konto",
-  "accountLocalOnlyMessage": "Använder Echoes lokalt — synkroniseras inte med Nostr",
+  "accountLocalOnlyMessage": "Använder Echoes Notes lokalt — synkroniseras inte med Nostr",
   "accountSignInButton": "Logga in",
   "accountSignedInAs": "Inloggad som {npub}",
   "accountSignOutButton": "Logga ut",
   "accountSignOutConfirmTitle": "Logga ut?",
   "accountSignOutConfirmBody": "Dina anteckningar finns kvar på den här enheten. Du kan logga in igen när som helst.",
-  "onboardingWelcomeTitle": "Välkommen till Echoes",
+  "onboardingWelcomeTitle": "Välkommen till Echoes Notes",
   "onboardingIntroLocalTitle": "Dina anteckningar, alltid på din enhet",
   "onboardingIntroLocalBody": "Varje anteckning sparas först lokalt, så appen fungerar helt offline. Inget lämnar din enhet om du inte väljer att synkronisera det.",
   "onboardingIntroSyncTitle": "Valfri synkronisering via Nostr",
@@ -173,12 +188,12 @@
   "onboardingIntroEncryptionTitle": "Alltid krypterat",
   "onboardingIntroEncryptionBody": "Anteckningar som synkroniseras till Nostr är end-to-end-krypterade, så relädrifter — och alla andra — kan aldrig läsa innehållet.",
   "onboardingIntroAmberTitle": "Logga in utan att exponera din nyckel",
-  "onboardingIntroAmberBody": "Använd Amber för att logga in: din privata nyckel stannar i Amber och delas aldrig med Echoes.",
+  "onboardingIntroAmberBody": "Använd Amber för att logga in: din privata nyckel stannar i Amber och delas aldrig med Echoes Notes.",
   "onboardingIntroSecurityTitle": "Säkerhet från grunden",
-  "onboardingIntroSecurityBody": "Din privata nyckel finns i enhetens krypterade nyckellager — eller, med Amber, rör den aldrig Echoes alls. Foton och röstanteckningar krypteras innan de någonsin lämnar din enhet. Anteckningar kan låsas med ett lösenord, och inget av detta ingår någonsin i telefonens säkerhetskopior.",
+  "onboardingIntroSecurityBody": "Din privata nyckel finns i enhetens krypterade nyckellager — eller, med Amber, rör den aldrig Echoes Notes alls. Foton och röstanteckningar krypteras innan de någonsin lämnar din enhet. Anteckningar kan låsas med ett lösenord, och inget av detta ingår någonsin i telefonens säkerhetskopior.",
   "onboardingNextButton": "Nästa",
   "onboardingBackButton": "Tillbaka",
-  "onboardingSkipButton": "Hoppa över — använd Echoes endast lokalt",
+  "onboardingSkipButton": "Hoppa över — använd Echoes Notes endast lokalt",
   "onboardingRelayTitle": "Välj reläer för synkronisering",
   "onboardingRelayBody": "Reläer är där dina krypterade anteckningar lagras när du synkroniserar. Lägg till en eller flera — dessa populära är en bra start:",
   "onboardingFinishButton": "Kom igång",
@@ -217,7 +232,7 @@
   "attachmentCustomUrlLabel": "Server-URL",
   "attachmentProviderHint": "Vissa publika värdar (t.ex. Primal, nostr.build) avvisar krypterade uppladdningar direkt — de validerar äkta bildinnehåll, vilket krypterad data aldrig är. Föredra en Blossom-värd som lagrar rå data, eller peka Anpassad… mot en självhostad.",
   "sectionSupport": "Stöd",
-  "supportEchoesTitle": "Stöd Echoes",
+  "supportEchoesTitle": "Stöd Echoes Notes",
   "lightningAddressCopied": "⚡ {address} kopierad till urklipp",
   "cancelButton": "Avbryt",
   "passwordLabel": "Lösenord",

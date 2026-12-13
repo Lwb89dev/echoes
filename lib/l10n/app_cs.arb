@@ -58,13 +58,28 @@
   "checklistItemHint": "Položka seznamu",
   "addItemButton": "Přidat položku",
   "completedItemsSection": "Hotovo ({count})",
-  "@completedItemsSection": { "placeholders": { "count": { "type": "int" } } },
+  "@completedItemsSection": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "duplicateChecklistItemMessage": "Už je na seznamu, hotovo",
   "restoreChecklistItemButton": "Obnovit",
   "noteSyncedMessage": "Poznámka synchronizována",
   "noteSyncedFirstTimeMessage": "Poznámka poprvé synchronizována",
   "notePartiallySyncedMessage": "Synchronizováno na {accepted} z {total} relayů",
-  "@notePartiallySyncedMessage": { "placeholders": { "accepted": { "type": "int" }, "total": { "type": "int" } } },
+  "@notePartiallySyncedMessage": {
+    "placeholders": {
+      "accepted": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "checklistProgress": "Hotovo {done} z {total}",
   "showCompletedItemsTooltip": "Zobrazit dokončené položky",
   "hideCompletedItemsTooltip": "Skrýt dokončené položky",
@@ -159,13 +174,13 @@
   "sectionLanguage": "Jazyk",
   "langSystem": "Výchozí podle systému",
   "sectionAccount": "Účet",
-  "accountLocalOnlyMessage": "Echoes se používá pouze lokálně — bez synchronizace s Nostr",
+  "accountLocalOnlyMessage": "Echoes Notes se používá pouze lokálně — bez synchronizace s Nostr",
   "accountSignInButton": "Přihlásit se",
   "accountSignedInAs": "Přihlášen jako {npub}",
   "accountSignOutButton": "Odhlásit se",
   "accountSignOutConfirmTitle": "Odhlásit se?",
   "accountSignOutConfirmBody": "Vaše poznámky zůstanou v tomto zařízení. Kdykoli se můžete přihlásit znovu.",
-  "onboardingWelcomeTitle": "Vítejte v Echoes",
+  "onboardingWelcomeTitle": "Vítejte v Echoes Notes",
   "onboardingIntroLocalTitle": "Vaše poznámky vždy ve vašem zařízení",
   "onboardingIntroLocalBody": "Každá poznámka se nejprve uloží lokálně, takže aplikace funguje zcela offline. Nic neopustí vaše zařízení, pokud se nerozhodnete pro synchronizaci.",
   "onboardingIntroSyncTitle": "Volitelná synchronizace přes Nostr",
@@ -173,12 +188,12 @@
   "onboardingIntroEncryptionTitle": "Vždy šifrováno",
   "onboardingIntroEncryptionBody": "Poznámky synchronizované s Nostr jsou šifrovány end-to-end, takže provozovatelé relé — ani nikdo jiný — nemohou nikdy přečíst jejich obsah.",
   "onboardingIntroAmberTitle": "Přihlaste se bez odhalení klíče",
-  "onboardingIntroAmberBody": "Přihlaste se pomocí Amber: váš soukromý klíč zůstává v Amberu a nikdy není sdílen s Echoes.",
+  "onboardingIntroAmberBody": "Přihlaste se pomocí Amber: váš soukromý klíč zůstává v Amberu a nikdy není sdílen s Echoes Notes.",
   "onboardingIntroSecurityTitle": "Bezpečnost od návrhu",
-  "onboardingIntroSecurityBody": "Váš soukromý klíč je uložen v šifrovaném úložišti klíčů zařízení — nebo se s Amberem k Echoes vůbec nedostane. Fotky a hlasové poznámky jsou šifrovány dříve, než opustí zařízení. Poznámky lze uzamknout heslem a nic z toho není nikdy součástí zálohy telefonu.",
+  "onboardingIntroSecurityBody": "Váš soukromý klíč je uložen v šifrovaném úložišti klíčů zařízení — nebo se s Amberem k Echoes Notes vůbec nedostane. Fotky a hlasové poznámky jsou šifrovány dříve, než opustí zařízení. Poznámky lze uzamknout heslem a nic z toho není nikdy součástí zálohy telefonu.",
   "onboardingNextButton": "Další",
   "onboardingBackButton": "Zpět",
-  "onboardingSkipButton": "Přeskočit — používat Echoes pouze lokálně",
+  "onboardingSkipButton": "Přeskočit — používat Echoes Notes pouze lokálně",
   "onboardingRelayTitle": "Vyberte relé pro synchronizaci",
   "onboardingRelayBody": "Relé jsou místa, kam se ukládají vaše šifrované poznámky při synchronizaci. Přidejte jedno nebo více — tato oblíbená jsou dobrým začátkem:",
   "onboardingFinishButton": "Začít",
@@ -217,7 +232,7 @@
   "attachmentCustomUrlLabel": "URL serveru",
   "attachmentProviderHint": "Některé veřejné servery (např. Primal, nostr.build) šifrovaná nahrání rovnou odmítají — ověřují skutečný obsah obrázku, kterým šifrovaná data nikdy nejsou. Zvolte Blossom server ukládající neprůhledná data, nebo nastavte „Vlastní…“ na vlastní server.",
   "sectionSupport": "Podpora",
-  "supportEchoesTitle": "Podpořte Echoes",
+  "supportEchoesTitle": "Podpořte Echoes Notes",
   "lightningAddressCopied": "⚡ {address} zkopírováno do schránky",
   "cancelButton": "Zrušit",
   "passwordLabel": "Heslo",

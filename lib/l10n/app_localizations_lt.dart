@@ -433,7 +433,8 @@ class AppLocalizationsLt extends AppLocalizations {
   String get sectionAccount => 'Paskyra';
 
   @override
-  String get accountLocalOnlyMessage => '„Echoes“ naudojama vietoje — nesinchronizuojama su Nostr';
+  String get accountLocalOnlyMessage =>
+      '„Echoes Notes“ naudojama vietoje — nesinchronizuojama su Nostr';
 
   @override
   String get accountSignInButton => 'Prisijungti';
@@ -454,7 +455,7 @@ class AppLocalizationsLt extends AppLocalizations {
       'Jūsų užrašai lieka šiame įrenginyje. Bet kada galite prisijungti iš naujo.';
 
   @override
-  String get onboardingWelcomeTitle => 'Sveiki atvykę į „Echoes“';
+  String get onboardingWelcomeTitle => 'Sveiki atvykę į „Echoes Notes“';
 
   @override
   String get onboardingIntroLocalTitle => 'Jūsų užrašai visada jūsų įrenginyje';
@@ -482,14 +483,14 @@ class AppLocalizationsLt extends AppLocalizations {
 
   @override
   String get onboardingIntroAmberBody =>
-      'Prisijungimui naudokite Amber: jūsų privatus raktas lieka Amber programėlėje ir niekada nėra bendrinamas su „Echoes“.';
+      'Prisijungimui naudokite Amber: jūsų privatus raktas lieka Amber programėlėje ir niekada nėra bendrinamas su „Echoes Notes“.';
 
   @override
   String get onboardingIntroSecurityTitle => 'Sauga nuo pat pradžių';
 
   @override
   String get onboardingIntroSecurityBody =>
-      'Jūsų privatusis raktas saugomas įrenginio šifruotoje raktų saugykloje — arba, naudojant „Amber“, apskritai nepasiekia „Echoes“. Nuotraukos ir balso užrašai šifruojami prieš jiems paliekant įrenginį. Užrašus galima užrakinti slaptažodžiu, ir niekas iš to niekada nepatenka į telefono atsargines kopijas.';
+      'Jūsų privatusis raktas saugomas įrenginio šifruotoje raktų saugykloje — arba, naudojant „Amber“, apskritai nepasiekia „Echoes Notes“. Nuotraukos ir balso užrašai šifruojami prieš jiems paliekant įrenginį. Užrašus galima užrakinti slaptažodžiu, ir niekas iš to niekada nepatenka į telefono atsargines kopijas.';
 
   @override
   String get onboardingNextButton => 'Toliau';
@@ -498,7 +499,7 @@ class AppLocalizationsLt extends AppLocalizations {
   String get onboardingBackButton => 'Atgal';
 
   @override
-  String get onboardingSkipButton => 'Praleisti — naudoti „Echoes“ tik vietoje';
+  String get onboardingSkipButton => 'Praleisti — naudoti „Echoes Notes“ tik vietoje';
 
   @override
   String get onboardingRelayTitle => 'Pasirinkite sinchronizavimo reles';
@@ -639,7 +640,7 @@ class AppLocalizationsLt extends AppLocalizations {
   String get sectionSupport => 'Parama';
 
   @override
-  String get supportEchoesTitle => 'Paremkite Echoes';
+  String get supportEchoesTitle => 'Paremkite Echoes Notes';
 
   @override
   String lightningAddressCopied(String address) {
